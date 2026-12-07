@@ -1,0 +1,6 @@
+.container {
+    max-width: 960px;
+}
+body{
+    background-image: linear-gradient(to bottom, white, bisque);
+}

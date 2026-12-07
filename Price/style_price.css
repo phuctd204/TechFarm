@@ -1,0 +1,139 @@
+header {
+    background-color: #343a40;
+}
+
+.navbar {
+    padding: 0.5rem 1rem;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: #ffc107;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-brand img {
+    height: 40px;
+    margin-right: 10px;
+}
+
+.navbar-nav .nav-item .nav-link {
+    color: #ffffff;
+    margin-right: 1rem;
+    transition: color 0.3s;
+}
+
+.navbar-nav .nav-item .nav-link:hover {
+    color: #ffc107;
+}
+
+.text-end .btn {
+    margin-left: 0.5rem;
+}
+
+h1{
+    text-align: center;
+    color:#73bf78;
+} 
+
+h2 {
+    font-size: 50px;
+}
+
+.hero {
+    background-image: url(images/khu-cong-nghe-cao-an-thai-nhin-tu-tren-cao..jpg);
+    background-size:cover;
+    background-repeat: no-repeat;
+    
+}
+
+.box-text{
+    background-color: rgba(255, 255, 255, 0.6);
+    width: 100%;
+    height: 100%;
+}
+
+/* Footer Styles */
+footer {
+    background-color: #343a40;
+    color: #ffffff;
+    padding: 2rem 1rem;
+}
+
+footer h5 {
+    color: #ffc107;
+    margin-bottom: 1rem;
+}
+
+footer p {
+    margin: 0.5rem 0;
+}
+
+footer .bi {
+    margin-right: 0.5rem;
+}
+
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: #ffc107;
+}
+
+.pricing-section {
+    padding: 3rem 1rem;
+}
+
+.pricing-section h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.pricing-section p {
+    color: #000;
+    margin-bottom: 2rem;
+}
+
+.card {
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card h5 {
+    color: #003300;
+}
+
+.card .btn {
+    background-color: #ffc107;
+    color: #fff;
+    border: none;
+}
+
+.card .btn:hover {
+    background-color: #ff9800;
+}
+
+.sanpham {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+.sp {
+    border: 1px solid black;
+    margin: 5px;
+    padding-bottom: 5px;
+}
+
+.content {
+    padding-top: 50px;
+    padding-left: 50px;
+}
+
+.content h3 {
+    color: green;
+}

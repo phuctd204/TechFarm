@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous">
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/MaterialDesign-Webfont/5.3.45/css/materialdesignicons.css"
+    integrity="sha256-NAxhqDvtY0l4xn+YVa6WjAcmd94NNfttjNsDmNatFVc="
+    crossorigin="anonymous" />
+
+
+  <!-- BOOTSTRAP -->
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css">
+  <!-- BOOTSTRAP ICON -->
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
+  <!-- CUSTOM CSS -->
+  <link rel="stylesheet"
+    href="style_contactus.css">
+
+
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header>
+    <nav class="navbar navbar-expand-sm navbar-dark bg-dark py-4">
+      <div class="container-fluid">
+        <a href="../Landing/landing.html"
+          class="navbar-brand ms-2 fw-bold text-warning">
+          <img src="../logo.svg"
+            alt="">
+          TechFarm
+        </a>
+        <button type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbar-Nav"
+          class="navbar-toggler">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse"
+          id="navbar-Nav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item active">
+              <a href="../Landing/landing.html"
+                class="nav-link active fs-6 me-3">
+                Trang chủ
+              </a>
+            </li>
+            <li class="nav-item active">
+              <a href="../News/news.html"
+                class="nav-link fs-6 me-3">
+                Tin tức
+              </a>
+            </li>
+            <li class="nav-item active">
+              <a href="../AboutUs/aboutus.html"
+                class="nav-link fs-6 me-3">
+                Về chúng tôi
+              </a>
+            </li>
+            <li class="nav-item active">
+              <a href="../Product/product.html"
+                class="nav-link fs-6 me-3">
+                Sản phẩm
+              </a>
+            </li>
+            <li class="nav-item active">
+              <a href="../Price/price.html"
+                class="nav-link fs-6 me-3">
+                Giá
+              </a>
+            </li>
+            <li class="nav-item active">
+              <a href="../ContactUs/contactus.html"
+                class="nav-link fs-6 me-3">
+                Liên hệ
+              </a>
+            </li>
+            <li class="nav-item active">
+              <a href="../Career/career.html"
+                class="nav-link fs-6 me-3">
+                Việc làm
+              </a>
+            </li>
+          </ul>
+          <div class="text-end"
+            id="auth-buttons">
+            <a type="button"
+              href="../Login/login.html"
+              class="btn btn-warning btn-info me-1 fw-semibold">Đăng nhập</a>
+            <a type="button"
+              href="../Register/register.html"
+              class="btn btn-warning btn-info fw-semibold">Đăng ký</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div class="title text-center container-fluid p-0 hero">
+    <div class="box-text p-4">
+      <h1 class=" display-2 fw-semibold">LIÊN HỆ CÙNG CHÚNG TÔI</h1>
+      <p class="fs-4">Liên hệ ngay để nhận được thông tin chi tiết, mẫu thử và giải đáp các thắc mắc của bạn</p>
+    </div>
+  </div>
+
+  <div class="container-fluid">
+    <div class="row justify-content-center">
+      <div class="thong-tin col-sm-6">
+        <p><i class="bi bi-map"><b> Địa chỉ: </b></i>CN1: Khu công nghệ cao, TP Thủ Đức, TP Hồ Chí Minh</p>
+        <p>CN2: Thị trấn Lạc Dương, TP. Đà Lạt, Lâm Đồng</p>
+        <p><i class="bi bi-telephone"><b> Hotline: </b></i>(+84) 0868884441</p>
+        <p><i class="bi bi-envelope"><b> Email: </b></i> info@techfarm.org.vn</p>
+        <hr>
+        <h4><b>Hợp tác doanh nghiệp</b></h4>
+        <p><b>Số điện thoại: </b>(+84) 0988444333</p>
+        <p><b>Email: </b>hoptac@techfarm.org.vn</p>
+      </div>
+      <div class="contact col-sm-6 form-lienhe shadow rounded">
+        <form>
+          <h3>Liên hệ ngay với chúng tôi</h3>
+          <div class="row">
+            <label for="name"
+              class="col-sm-4">Họ tên</label>
+            <input type="text"
+              name="name"
+              id="name"
+              class="col-sm-8"
+              placeholder="Họ tên">
+          </div>
+          <div class="row">
+            <label for="sdt"
+              class="col-sm-4">Số điện thoại</label>
+            <input type="tel"
+              name="sdt"
+              id="sdt"
+              class="col-sm-8"
+              placeholder="Số điện thoại">
+          </div>
+          <div class="row">
+            <label for="chucvu"
+              class="col-sm-4">Chức vụ</label>
+            <input type="text"
+              name="chucvu"
+              id="chucvu"
+              class="col-sm-8"
+              placeholder="Chức vụ">
+          </div>
+          <div class="row">
+            <label for="mail"
+              class="col-sm-4">Email</label>
+            <input type="email"
+              name="mail"
+              id="mail"
+              class="col-sm-8"
+              placeholder="Email">
+          </div>
+          <div class="row">
+            <label for="nd"
+              class="col-sm-4">Nội dung liên hệ</label>
+            <textarea class="col-sm-8"
+              rows="5"></textarea>
+          </div>
+          <button type="submit"
+            class="btn btn-success">Gửi</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+ <!-- FOOTER -->
+  <footer>
+    <div class="container-fluid bg-dark text-white py-4">
+      <div class="row">
+        <div class="col-md-4 align-content-center text-center">
+          <h5 class="text-warning"><img src="../logo.svg"
+              alt=""
+              class="me-1">TechFarm</h5>
+          <p class="fw-semibold text-warning text-uppercase">Giải pháp nông nghiệp hiện đại</p>
+        </div>
+
+        <div class="col-md-4 text-md-start align-content-center">
+          <p><i class="bi bi-geo-alt"></i> <span class="fw-bold">Địa chỉ:</span> Đường Hàn Thuyên, khu phố 6, Thủ Đức,
+            Hồ Chí Minh </p>
+          <p><i class="bi bi-telephone"></i><span class="fw-bold"> SĐT:</span> 0888450986</p>
+          <p><i class="bi bi-envelope"></i> <span class="fw-bold">Email:</span> 22521157@gm.uit.edu.vn </p>
+        </div>
+
+        <div class="col-md-2 mt-2">
+          <h5 class="text-warning text-uppercase">Liên kết</h5>
+          <ul class="list-unstyled">
+            <li>
+              <a href="../Landing/landing.html"
+                class="text-decoration-none text-white">Trang chủ</a>
+            </li>
+            <li>
+              <a href="../AboutUs/aboutus.html"
+                class="text-decoration-none text-white">Về chúng tôi</a>
+            </li>
+            <li>
+              <a href="../Product/product.html"
+                class="text-decoration-none text-white">Sản phẩm</a>
+            </li>
+            <li>
+              <a href="../Price/price.html"
+                class="text-decoration-none text-white">Giá</a>
+            </li>
+            <li>
+              <a href="../ContactUs/contactus.html"
+                class="text-decoration-none text-white ">Liên hệ</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="col-md-2">
+          <br>
+          <br>
+          <ul class="list-unstyled">
+            <li>
+              <a href="../News/news.html"
+                class="text-decoration-none text-white">Tin tức</a>
+            </li>
+            <li>
+              <a href="../Career/career.html"
+                class="text-decoration-none text-white">Việc làm</a>
+            </li>
+            <li>
+              <a href=""
+                class="text-decoration-none text-white">Điều khoản dịch vụ</a>
+            </li>
+            <li>
+              <a href=""
+                class="text-decoration-none text-white">Chính sách bảo mật</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

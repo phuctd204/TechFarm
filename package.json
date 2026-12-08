@@ -5,7 +5,9 @@
   "description": "TechFarm: website tĩnh giới thiệu giải pháp nông nghiệp công nghệ cao",
   "scripts": {
     "start": "serve -l 4173 .",
-    "test": "playwright test"
+    "test": "node --test tests/api.test.js && playwright test",
+    "test:api": "node --test tests/api.test.js",
+    "test:e2e": "playwright test"
   },
   "devDependencies": {
     "@playwright/test": "^1.49.0",

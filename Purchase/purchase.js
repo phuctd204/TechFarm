@@ -62,3 +62,11 @@ document.getElementById("order-form").addEventListener("submit", (e) => {
 		document.getElementById("order-help").textContent = "Chọn ít nhất một mục từ bảng giá trước khi gửi.";
 	}
 }, true);
+
+// Đưa nội dung đơn vào email gửi đi
+window.TF_extraFields = () => [{
+	label: "Đơn hàng",
+	value: lines.map((l) => l.name + (l.kind === "device" ? " x" + l.qty : "") + " - " + fmt(l.kind === "device" ? l.price * l.qty : l.price)).join("\n")
+		+ "\nDịch vụ theo năm: " + document.getElementById("t-year").textContent
+		+ "\nThiết bị một lần: " + document.getElementById("t-once").textContent,
+}];

@@ -62,6 +62,7 @@ Kiểm tra bằng `sloplint` của Hallmark: không còn lỗi nặng trên cả
 ├── tokens.css  base.css  site.css  site.js
 ├── auth.js           # đăng ký, đăng nhập, phiên (localStorage)
 ├── services.js       # bảng giá mẫu dùng cho Tài khoản và Đặt hàng
+├── api/form.js       # Vercel Function nhận biểu mẫu, gửi email qua Resend
 ├── 404.html  robots.txt  sitemap.xml
 ├── tests/  playwright.config.js  .github/workflows/test.yml   # kiểm thử tự động
 ├── logo.svg
@@ -116,3 +117,17 @@ Bộ kiểm thử Playwright (desktop và mobile) kiểm tra: mọi trang tải 
 ## Giá và pháp lý
 
 Giá hiển thị bằng VNĐ, quy đổi từ giá mẫu USD theo 1 USD = 25.000đ; sửa tại `services.js` và các trang Giá, Landing. Ba trang trong `Legal/` là văn bản mẫu, cần luật sư rà soát trước khi vận hành thật.
+
+## Nhận biểu mẫu qua email
+
+Năm biểu mẫu (liên hệ, đối tác ở Landing, tuyển dụng, nhận bản tin, đặt hàng) gửi tới `/api/form`, một Vercel Function chuyển nội dung thành email qua [Resend](https://resend.com). Không có cơ sở dữ liệu. Chống spam bằng ô bẫy ẩn, kiểm tra nguồn gửi (origin), giới hạn độ dài.
+
+Cần đặt trong Vercel (Settings, Environment Variables) rồi deploy lại:
+
+| Biến | Ý nghĩa |
+| ---- | ------- |
+| `RESEND_API_KEY` | Khóa API của Resend |
+| `FORM_TO` | Email nhận biểu mẫu (nhiều địa chỉ cách nhau bằng dấu phẩy) |
+| `FORM_FROM` | Địa chỉ gửi đã xác thực tên miền trên Resend. Bỏ trống thì dùng `onboarding@resend.dev`, chỉ gửi được tới email của chủ tài khoản Resend |
+
+Chưa đặt biến thì biểu mẫu báo "chưa được kết nối", không giả vờ đã gửi. Kiểm thử hàm bằng `npm run test:api`.

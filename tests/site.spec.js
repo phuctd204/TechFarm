@@ -95,12 +95,45 @@ test("Landing: bảng tính chi phí cộng đúng", async ({ page }) => {
   await expect(page.locator("#sum-once")).toHaveText("22.500.000đ");
 });
 
-test("form liên hệ báo trung thực là chưa kết nối", async ({ page }) => {
+async function fillContact(page) {
   await page.goto("/ContactUs/contactus.html");
   await page.fill("#name", "Người thử");
   await page.fill("#sdt", "0900000000");
   await page.fill("#mail", "a@example.com");
   await page.fill("#nd", "Xin chào");
+}
+
+test("form liên hệ: máy chủ chưa cấu hình thì báo trung thực", async ({ page }) => {
+  await page.route("**/api/form", (r) => r.fulfill({ status: 503, json: { error: "not_configured" } }));
+  await fillContact(page);
   await page.locator(".contact__form [type=submit]").click();
   await expect(page.locator("#contact-help")).toContainText("chưa được kết nối");
+});
+
+test("form liên hệ: gửi đúng dữ liệu và báo đã nhận", async ({ page }) => {
+  let payload;
+  await page.route("**/api/form", async (r) => { payload = r.request().postDataJSON(); await r.fulfill({ status: 200, json: { ok: true } }); });
+  await fillContact(page);
+  await page.locator(".contact__form [type=submit]").click();
+  await expect(page.locator("#contact-help")).toContainText("Đã nhận");
+  expect(payload.form).toBe("contact");
+  expect(payload.website).toBe("");
+  expect(payload.fields).toEqual(expect.arrayContaining([{ label: "Họ tên", value: "Người thử" }]));
+});
+
+test("đặt hàng: email có chi tiết đơn", async ({ page }) => {
+  let payload;
+  await page.route("**/api/form", async (r) => { payload = r.request().postDataJSON(); await r.fulfill({ status: 200, json: { ok: true } }); });
+  await page.goto("/Purchase/purchase.html?item=tracegreen");
+  await page.fill("#firstName", "Người thử");
+  await page.fill("#email", "a@example.com");
+  for (const el of await page.locator("#order-form [required]:visible").all()) {
+    const t = await el.getAttribute("type");
+    if (t === "checkbox") await el.check(); else if (!(await el.inputValue())) await el.fill(t === "tel" ? "0900000000" : "Thử");
+  }
+  await page.locator("#order-form [type=submit]").click();
+  await expect.poll(() => payload && payload.form).toBe("order");
+  const order = payload.fields.find((f) => f.label === "Đơn hàng");
+  expect(order.value).toContain("TraceGREEN");
+  expect(order.value).toContain("95.000.000đ");
 });

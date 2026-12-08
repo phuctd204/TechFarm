@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Ảnh đại diện minh họa: Nguyễn Anh Hải Ngọc">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe6ee"/><stop offset="1" stop-color="#b9c5d4"/></linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efc7a6"/><stop offset="1" stop-color="#e2b08c"/></linearGradient>
+  </defs>
+  <rect width="320" height="320" fill="url(#bg)"/>
+  <path d="M96 150c-6-60 24-96 64-96s70 36 64 96c-2 40 6 78 14 96H82c8-18 16-56 14-96z" fill="#1d1918"/>
+  <path d="M140 190h40v62h-40z" fill="#d6a07e"/>
+  <path d="M28 320c0-52 34-78 92-86l40 58 40-58c58 8 92 34 92 86z" fill="#26344d"/>
+  <path d="M126 236L160 300 194 236 178 230 160 254 142 230z" fill="#f4f5f7"/>
+  <path d="M120 234l40 66-30 20H92z" fill="#ffffff14"/><path d="M200 234l-40 66 30 20h38z" fill="#ffffff14"/><path d="M126 236L160 300" stroke="#00000030" stroke-width="3"/><path d="M194 236L160 300" stroke="#00000030" stroke-width="3"/>
+  <ellipse cx="107" cy="150" rx="8" ry="14" fill="#e2b08c"/><ellipse cx="213" cy="150" rx="8" ry="14" fill="#e2b08c"/>
+  <ellipse cx="160" cy="148" rx="54" ry="64" fill="url(#skin)"/>
+  <path d="M104 142c0-44 24-70 58-70 34 0 56 26 54 70-14-26-34-40-62-40-22 0-38 14-50 40z" fill="#1d1918"/>
+  <path d="M129 136q11-6 22-1" fill="none" stroke="#2a2220" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M169 135q11-5 22 1" fill="none" stroke="#2a2220" stroke-width="3.5" stroke-linecap="round"/>
+  <ellipse cx="140" cy="150" rx="5.5" ry="4" fill="#2a2220"/><ellipse cx="180" cy="150" rx="5.5" ry="4" fill="#2a2220"/>
+  <path d="M160 152v22q-6 4-10 1" fill="none" stroke="#c9946f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M141 189q19 12 38 0" fill="none" stroke="#a8604f" stroke-width="4" stroke-linecap="round"/>
+
+</svg>

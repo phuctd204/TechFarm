@@ -1,23 +1,35 @@
-document.addEventListener('DOMContentLoaded', function () {
-    const user = JSON.parse(localStorage.getItem('user'));
-    const avatar = localStorage.getItem('avatar');
-    if (user && avatar) {
-      const authButtons = document.getElementById('auth-buttons');
-      authButtons.innerHTML = `
-        <div class="dropdown">
-          <img src="${avatar}" alt="User Avatar" class="rounded-circle dropdown-toggle" width="40" height="40" id="avatarDropdown" data-bs-toggle="dropdown" aria-expanded="false">
-          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="avatarDropdown">
-            <li><a class="dropdown-item" href="../Account/account.html">Tài khoản</a></li>
-            <li><a class="dropdown-item" href="../Purchase/purchase.html">Thanh toán</a></li>
-            <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="#" id="logoutBtn">Đăng xuất</a></li>
-          </ul>
-        </div>
-      `;
-      document.getElementById('logoutBtn').addEventListener('click', function () {
-        localStorage.removeItem('user');
-        localStorage.removeItem('avatar');
-        window.location.href = '../Landing/landing.html';
-      });
-    }
-});
+/* Cost tool: totals the prices printed on the Giá page */
+(function () {
+  const form = document.getElementById('calc');
+  if (!form) return;
+  const year = document.getElementById('sum-year');
+  const once = document.getElementById('sum-once');
+  const fmt = (n) => n.toLocaleString('vi-VN') + '$';
+  const update = () => {
+    let y = 0, o = 0;
+    form.querySelectorAll('input[type="checkbox"]:checked').forEach((c) => { y += Number(c.dataset.price); });
+    form.querySelectorAll('input[type="number"]').forEach((n) => {
+      const q = Math.min(99, Math.max(0, parseInt(n.value, 10) || 0));
+      o += q * Number(n.dataset.price);
+    });
+    year.textContent = fmt(y);
+    once.textContent = fmt(o);
+  };
+  form.addEventListener('input', update);
+  form.addEventListener('change', update);
+  form.addEventListener('submit', (e) => e.preventDefault());
+  update();
+})();
+
+/* One reveal for the layers; content is visible if this never runs */
+(function () {
+  const items = document.querySelectorAll('.layer');
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    items.forEach((i) => i.classList.add('is-in'));
+    return;
+  }
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+  }, { threshold: 0.15 });
+  items.forEach((i) => io.observe(i));
+})();

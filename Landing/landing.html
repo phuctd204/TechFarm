@@ -1,362 +1,292 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport"
-    content="width=device-width, initial-scale=1.0">
-  <title>Home</title>
-
-  <!-- Bootstrap 5 -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-    rel="stylesheet"
-    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-    crossorigin="anonymous">
-  <!-- Custom css -->
-  <link rel="stylesheet"
-    href="./landing_page.css">
-  <!-- Bootstrap icon -->
-  <link rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechFarm | Nông nghiệp thông minh bằng IoT và AI</title>
+  <meta name="description" content="TechFarm cung cấp thiết bị IoT, phần mềm truy vết nguồn gốc và AI dự báo năng suất cho nông dân và hợp tác xã Việt Nam.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="./landing_page.css">
 </head>
 
 <body>
+  <a class="skip" href="#main">Bỏ qua điều hướng</a>
 
   <!-- HEADER -->
-  <header>
-    <nav class="navbar navbar-expand-sm navbar-dark bg-dark py-4">
-      <div class="container-fluid">
-        <a href="./landing.html"
-          class="navbar-brand ms-2 fw-bold text-warning">
-          <img src="../logo.svg"
-            alt="">
-          TechFarm
-        </a>
-        <button type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbar-Nav"
-          class="navbar-toggler">
-          <span class="navbar-toggler-icon"></span>
-        </button>
+  <header class="nav">
+    <div class="container nav__bar">
+      <a href="./landing.html" class="brand">
+        <img src="../logo.svg" alt="" width="32" height="32">
+        <span>TechFarm</span>
+      </a>
 
-        <div class="collapse navbar-collapse"
-          id="navbar-Nav">
-          <ul class="navbar-nav mx-auto">
-            <li class="nav-item active">
-              <a href="./landing.html"
-                class="nav-link active fs-6 me-3">
-                Trang chủ
-              </a>
-            </li>
-            <li class="nav-item active">
-              <a href="../News/news.html"
-                class="nav-link fs-6 me-3">
-                Tin tức
-              </a>
-            </li>
-            <li class="nav-item active">
-              <a href="../AboutUs/aboutus.html"
-                class="nav-link fs-6 me-3">
-                Về chúng tôi
-              </a>
-            </li>
-            <li class="nav-item active">
-              <a href="../Product/product.html"
-                class="nav-link fs-6 me-3">
-                Sản phẩm
-              </a>
-            </li>
-            <li class="nav-item active">
-              <a href="../Price/price.html"
-                class="nav-link fs-6 me-3">
-                Giá
-              </a>
-            </li>
-            <li class="nav-item active">
-              <a href="../ContactUs/contactus.html"
-                class="nav-link fs-6 me-3">
-                Liên hệ
-              </a>
-            </li>
-            <li class="nav-item active">
-              <a href="../Career/career.html"
-                class="nav-link fs-6 me-3">
-                Việc làm
-              </a>
-            </li>
-          </ul>
-          <div class="text-end"
-            id="auth-buttons">
-            <a type="button"
-              href="../Login/login.html"
-              class="btn btn-warning btn-info me-1 fw-semibold">Đăng nhập</a>
-            <a type="button"
-              href="../Register/register.html"
-              class="btn btn-warning btn-info fw-semibold">Đăng ký</a>
-          </div>
+      <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="navbar-Nav">Menu</button>
+
+      <nav class="nav__menu" id="navbar-Nav" aria-label="Chính">
+        <ul class="nav__links">
+          <li><a href="./landing.html" aria-current="page">Trang chủ</a></li>
+          <li><a href="../News/news.html">Tin tức</a></li>
+          <li><a href="../AboutUs/aboutus.html">Về chúng tôi</a></li>
+          <li><a href="../Product/product.html">Sản phẩm</a></li>
+          <li><a href="../Price/price.html">Giá</a></li>
+          <li><a href="../ContactUs/contactus.html">Liên hệ</a></li>
+          <li><a href="../Career/career.html">Việc làm</a></li>
+        </ul>
+        <div class="nav__auth" id="auth-buttons">
+          <a href="../Login/login.html" class="btn btn--ghost">Đăng nhập</a>
+          <a href="../Register/register.html" class="btn btn--solid">Đăng ký</a>
         </div>
-      </div>
-    </nav>
+      </nav>
+    </div>
   </header>
 
-  <!-- HERO -->
-  <div class="container-fluid p-5 mb-3 text-warning text-center hero"
-    style="height: 300px;">
-    <h1 class="display-5 fw-bold mt-4 text-uppercase shadow"
-      style="text-shadow: 5px 5px 20px black, 5px 5px 15px white;">TechFarm</h1>
-    <h2 class="fw-bold"
-      style="text-shadow: 5px 5px 15px white, 5px 5px 20px black;">Tự hào là nền tảng nông nghiệp thông minh đi đầu Việt Nam
-    </h2>
-  </div>
+  <main id="main">
 
-  <!-- GIỚI THIỆU GIẢI PHÁP -->
-  <div class="container-fluid p-5 giaiphap-section">
-    <h3 class="text-center fw-bold">CUNG CẤP GIẢI PHÁP HIỆN ĐẠI</h3>
-    <p class="text-center mb-4">TechFarm tự hào là đơn vị đi đầu về giải pháp Nông nghiệp thông minh tại Việt Nam, với
-      hơn 1.000 nông dân và HTX trên toàn quốc và triển khai được 4 quốc gia khác ngoài Việt Nam. Hệ sinh thái tập trung
-      nền tảng công nghệ Internet vạn vật (IoT) và Trí tuệ nhân tạo (AI) trong các lĩnh vực:</p>
-    <div class="row">
-      <div class="col-sm-4">
-        <div class="card shadow rounded card-giaiphap">
-          <div class="card-body text-center">
-            <img src="./images/GiaiPhap/grabbdc62IoT_nong_trai.jpg"
-              height="300px"
-              alt=""
-              class="card-img-top mb-2">
-            <h5 class="card-title">Sản phẩm công nghệ</h5>
-            <p class="card-subtitle">DroneGREEN - máy bay tưới thuốc không người lái, hệ thống tưới tự động, robot nông nghiệp thông minh</p>
-          </div>
+    <!-- HERO -->
+    <section class="hero">
+      <img class="hero__img" src="../assets/photos/hero-hills.jpg" width="1920" height="1280"
+        alt="Đồi canh tác nhấp nhô trong ánh sáng vàng lúc bình minh" fetchpriority="high">
+      <div class="container hero__body">
+        <h1>Mùa vụ chắc tay nhờ dữ liệu.</h1>
+        <p class="hero__lead">IoT và AI giúp tưới đúng lúc, dự báo đúng năng suất.</p>
+        <div class="hero__actions">
+          <a href="../Price/price.html" class="btn btn--solid btn--lg">Xem bảng giá</a>
+          <a href="../ContactUs/contactus.html" class="btn btn--ghost btn--lg">Liên hệ tư vấn</a>
         </div>
       </div>
+    </section>
 
-      <div class="col-sm-4">
-        <div class="card shadow rounded card-giaiphap">
-          <div class="card-body text-center">
-            <img src="./images/GiaiPhap/ea6e8a22-32b4-4eee-9ee1-c7bd59ac5265.png"
-              height="300px"
-              alt=""
-              class="card-img-top mb-2">
-            <h5 class="card-title">Dịch vụ phần mềm</h5>
-            <p class="card-subtitle">TraceGREEN - dịch vụ truy vết nguồn gốc, iOT-GREEN - quản lí hệ thống iOT trong nông nghiệp</p>
+    <!-- GIẢI PHÁP -->
+    <section class="layers" aria-labelledby="layers-h">
+      <div class="container">
+        <h2 id="layers-h" class="section-head">Ba lớp giải pháp cho một thửa ruộng</h2>
+
+        <article class="layer">
+          <div class="layer__media">
+            <img src="../assets/photos/floating-beds.jpg" width="1920" height="1279" loading="lazy"
+              alt="Nhìn từ trên cao: những luống rau nổi trên mặt nước và một người làm vườn trên xuồng">
           </div>
+          <div class="layer__text">
+            <span class="layer__no num">01</span>
+            <h3>Sản phẩm công nghệ</h3>
+            <p>DroneGREEN, máy bay tưới thuốc không người lái, hệ thống tưới tự động và robot nông nghiệp thông minh.</p>
+            <a class="link" href="../Product/product.html">Xem sản phẩm</a>
+          </div>
+        </article>
+
+        <article class="layer layer--flip">
+          <div class="layer__media">
+            <img src="../assets/photos/paddy-laos.jpg" width="1920" height="1280" loading="lazy"
+              alt="Cậu bé cho bò ăn rơm giữa ruộng lúa ngập nước, mặt nước phản chiếu ánh hoàng hôn">
+          </div>
+          <div class="layer__text">
+            <span class="layer__no num">02</span>
+            <h3>Dịch vụ phần mềm</h3>
+            <p>TraceGREEN truy vết nguồn gốc. iOT-GREEN quản lý hệ thống IoT trong nông nghiệp.</p>
+            <a class="link" href="../Price/price.html#iotgreen">Xem dịch vụ</a>
+          </div>
+        </article>
+
+        <article class="layer">
+          <div class="layer__media">
+            <img src="../assets/photos/crop-strips.jpg" width="1920" height="1440" loading="lazy"
+              alt="Nhìn từ trên cao: những dải cây trồng xanh chạy dài tới chân trời">
+          </div>
+          <div class="layer__text">
+            <span class="layer__no num">03</span>
+            <h3>BrainGREEN</h3>
+            <p>Nền tảng trí tuệ nhân tạo phân tích và dự báo năng suất, giá thị trường.</p>
+            <a class="link" href="../Price/price.html#braingreen">Xem BrainGREEN</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TÍNH CHI PHÍ -->
+    <section class="calc" aria-labelledby="calc-h">
+      <div class="container calc__grid">
+        <div class="calc__intro">
+          <h2 id="calc-h" class="section-head">Tính chi phí cho một năm</h2>
+          <p>Chọn dịch vụ và thiết bị để xem tổng. Đây là giá mẫu, chưa phải báo giá chính thức.</p>
+        </div>
+
+        <form class="calc__form" id="calc" aria-describedby="calc-note">
+          <fieldset>
+            <legend>Dịch vụ theo năm (giá mẫu)</legend>
+            <label class="opt">
+              <input type="checkbox" name="svc" value="3800" data-price="3800">
+              <span class="opt__name">TraceGREEN</span>
+              <span class="opt__price num">3.800$/năm</span>
+            </label>
+            <label class="opt">
+              <input type="checkbox" name="svc" value="5000" data-price="5000">
+              <span class="opt__name">iOT-GREEN</span>
+              <span class="opt__price num">5.000$/năm</span>
+            </label>
+            <label class="opt">
+              <input type="checkbox" name="svc" value="1000" data-price="1000">
+              <span class="opt__name">BrainGREEN</span>
+              <span class="opt__price num">1.000$/năm</span>
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Thiết bị, mua một lần (giá mẫu)</legend>
+            <label class="opt opt--qty">
+              <span class="opt__name">Robot nông nghiệp</span>
+              <span class="opt__price num">450$/con</span>
+              <input type="number" min="0" max="99" value="0" inputmode="numeric" name="robot" data-price="450" aria-label="Số lượng robot nông nghiệp">
+            </label>
+            <label class="opt opt--qty">
+              <span class="opt__name">Drone-GREEN</span>
+              <span class="opt__price num">200$/con</span>
+              <input type="number" min="0" max="99" value="0" inputmode="numeric" name="drone" data-price="200" aria-label="Số lượng Drone-GREEN">
+            </label>
+            <label class="opt opt--qty">
+              <span class="opt__name">Hệ thống tưới tiêu</span>
+              <span class="opt__price num">100$/hệ thống</span>
+              <input type="number" min="0" max="99" value="0" inputmode="numeric" name="tuoi" data-price="100" aria-label="Số lượng hệ thống tưới tiêu">
+            </label>
+          </fieldset>
+        </form>
+
+        <div class="calc__total" aria-live="polite">
+          <div>
+            <p class="calc__label">Dịch vụ mỗi năm</p>
+            <p class="calc__sum num" id="sum-year">0$</p>
+          </div>
+          <div>
+            <p class="calc__label">Thiết bị một lần</p>
+            <p class="calc__sum num" id="sum-once">0$</p>
+          </div>
+          <a href="../Price/price.html" class="btn btn--solid btn--lg">Đăng ký dịch vụ</a>
+          <p class="calc__note" id="calc-note">Giá mẫu, chưa gồm thuế.</p>
         </div>
       </div>
+    </section>
 
-      <div class="col-sm-4">
-        <div class="card shadow rounded card-giaiphap">
-          <div class="card-body text-center">
-            <img src="./images/GiaiPhap/tri-tue-nhan-tao-trong-nong-nghiep-1.jpg"
-              height="300px"
-              alt=""
-              class="card-img-top mb-2">
-            <h5 class="card-title">BrainGREEN</h5>
-            <p class="card-subtitle">Nền tảng trí tuệ nhân tạo thông minh phân tích, dự báo năng suất và thị trường</p>
-          </div>
+    <!-- GIỚI THIỆU: người bạn đồng hành -->
+    <section class="about" aria-labelledby="about-h">
+      <div class="container about__grid">
+        <div class="about__text">
+          <h2 id="about-h" class="section-head">Người bạn đồng hành của nông dân Việt Nam</h2>
+          <p>TechFarm là nền tảng hệ sinh thái nông nghiệp thông minh: từ quản lý sản xuất, phân tích dữ liệu đến kết nối thị trường. Nông dân tối ưu quy trình, nâng chất lượng sản phẩm và tăng thu nhập.</p>
+          <p>Trên ứng dụng di động, bạn theo dõi cây trồng, vật nuôi, dự báo thời tiết và tiếp cận thị trường.</p>
         </div>
+        <ul class="about__list">
+          <li><strong>Quản lý sản xuất</strong><span>Theo dõi cây trồng và vật nuôi.</span></li>
+          <li><strong>Phân tích dữ liệu</strong><span>Dự báo thời tiết và năng suất.</span></li>
+          <li><strong>Kết nối thị trường</strong><span>Tiếp cận người mua trực tiếp.</span></li>
+        </ul>
       </div>
-    </div>
-  </div>
+    </section>
 
-  <!-- QUẢNG CÁO -->
-  <div class="container-fluid p-3 my-0"
-    style="background-color: #d3ee98;">
-    <div class="row justify-content-around py-3">
-      <div class="col-md-5">
-        <img src="./images/unnamed.jpg"
-          alt="nextAI-image"
-          class="w-100">
-      </div>
-      <div class="col-md-7">
-        <h4 class="text-black text-uppercase">TechFarm - nền tảng hệ sinh thái nông nghiệp thông minh đi đầu tại việt
-          Nam</h5>
-        <h3 class="fw-bold">Được tin dùng bởi hơn 1000 nông dân và Hợp tác xã</h3>
-        <p>TechFarm là người bạn đồng hành tin cậy của nông dân Việt Nam. Với nền tảng hệ sinh thái nông nghiệp thông minh, TechFarm cung cấp một loạt các công cụ và dịch vụ, từ quản lý sản xuất, phân tích dữ liệu đến kết nối thị trường. Nhờ đó, nông dân có thể tối ưu hóa quy trình sản xuất, nâng cao chất lượng sản phẩm và tăng thu nhập.</p>
-        <p> Với ứng dụng di động của TechFarm, nông dân có thể dễ dàng theo dõi tình hình cây trồng, vật nuôi, dự báo thời tiết và tiếp cận thị trường.</p>
-      </div>
-    </div>
-  </div>
 
-  <!-- ĐỐI TÁC -->
-  <div class="doitac-section">
-    <div class="container my-5 text-center">
-      <h3 class="fw-bold">ĐỐI TÁC CỦA CHÚNG TÔI</h3>
-      <div id="partnerCarousel"
-        class="carousel slide "
-        data-bs-ride="carousel">
-        <div class="carousel-inner">
-          <div class="carousel-item active">
-            <img src="./images/DoiTac/doitac-1.jpg"
-              height="250"
-              class="d-block w-100"
-              alt="Partner 1">
-          </div>
-          <div class="carousel-item">
-            <img src="./images/DoiTac/doitac-2.jpg"
-              height="250"
-              class="d-block w-100"
-              alt="Partner 2">
-          </div>
-        </div>
-        <button class="carousel-control-prev"
-          type="button"
-          data-bs-target="#partnerCarousel"
-          data-bs-slide="prev">
-          <span class="carousel-control-prev-icon bg-secondary"></span>
-          <span class="visually-hidden">Previous</span>
-        </button>
-        <button class="carousel-control-next"
-          type="button"
-          data-bs-target="#partnerCarousel"
-          data-bs-slide="next">
-          <span class="carousel-control-next-icon bg-secondary"></span>
-          <span class="visually-hidden">Next</span>
-        </button>
+    <!-- ĐỐI TÁC (chỗ minh họa) -->
+    <section class="partners" aria-labelledby="partners-h">
+      <div class="container">
+        <h2 id="partners-h" class="section-head">Chỗ dành cho đối tác của bạn</h2>
+        <ul class="partners__slots">
+          <li><svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><circle cx="20" cy="20" r="14" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="20" cy="20" r="5" fill="currentColor"/></svg><span>Đối tác A</span></li>
+          <li><svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><path d="M6 32 20 8l14 24z" fill="currentColor"/></svg><span>Đối tác B</span></li>
+          <li><svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><rect x="7" y="7" width="12" height="26" fill="currentColor"/><rect x="21" y="15" width="12" height="18" fill="currentColor"/></svg><span>Đối tác C</span></li>
+          <li><svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><path d="M6 28c6-12 22-12 28 0" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><circle cx="20" cy="12" r="4" fill="currentColor"/></svg><span>Đối tác D</span></li>
+          <li><svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><path d="M20 5l13 8v14l-13 8-13-8V13z" fill="none" stroke="currentColor" stroke-width="4"/></svg><span>Đối tác E</span></li>
+          <li><svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><path d="M8 8h24v8H8zM8 24h14v8H8z" fill="currentColor"/></svg><span>Đối tác F</span></li>
+        </ul>
+        <p class="partners__note">Minh họa: đây là sáu ô trống, không phải đối tác thật. Thay bằng logo khi có đối tác đồng ý hiển thị.</p>
       </div>
-    </div>
+    </section>
+
     <!-- FORM ĐỐI TÁC -->
-    <div class="container-fluid p-5">
-      <!-- ẢNH TRÊN -->
-      <div class="row justify-content-center">
-        <div class="col-8 p-0">
-          <img src="./images/topimgformdoitac.jpg"
-            class="w-100">
+    <section class="join" aria-labelledby="join-h">
+      <div class="container join__grid">
+        <div class="join__intro">
+          <h2 id="join-h" class="section-head">Bạn muốn trở thành đối tác chiến lược của chúng tôi?</h2>
+          <p>Để lại thông tin, chúng tôi sẽ liên hệ lại.</p>
         </div>
-        <!-- FORM -->
-        <div class="col-8 form-doitac p-3">
-          <h3 class="text-center mb-4 fw-bold">Bạn muốn trở thành đối tác chiến lược của chúng tôi?</h3>
-          <form action="#">
-            <div class="row justify-content-center">
-              <div class="col-md-5">
-                <select name="gender"
-                  id="gender-doitac"
-                  class="form-select mb-3 border-warning ">
-                  <option value="nam"
-                    selected>Anh</option>
-                  <option value="nu">Chị</option>
-                </select>
-              </div>
-              <div class="col-md-5">
-                <input type="text"
-                  class="form-control mb-3 border-warning"
-                  id="hoten-doitac"
-                  placeholder="Họ tên">
-              </div>
+
+        <form class="form" action="#" data-endpoint="" novalidate>
+          <div class="form__row form__row--sm">
+            <div class="field field--sm">
+              <label for="gender-doitac">Xưng hô</label>
+              <select name="gender" id="gender-doitac">
+                <option value="nam" selected>Anh</option>
+                <option value="nu">Chị</option>
+              </select>
             </div>
-            <div class="row justify-content-center">
-              <div class="col-md-5">
-                <input type="tel"
-                  class="form-control mb-3 border-warning"
-                  id="sdt-doitac"
-                  placeholder="Số điện thoại">
-              </div>
-              <div class="col-md-5">
-                <input type="email"
-                  class="form-control mb-3 border-warning"
-                  id="email-doitac"
-                  placeholder="Email">
-              </div>
+            <div class="field">
+              <label for="hoten-doitac">Họ tên</label>
+              <input type="text" id="hoten-doitac" name="hoten" autocomplete="name" required>
             </div>
-            <div class="row justify-content-center">
-              <div class="col-md-10">
-                <textarea name="message"
-                  id="message-doitac"
-                  placeholder="Tin nhắn"
-                  class="form-control mb-3 border-warning"
-                  rows="3"></textarea>
-              </div>
+          </div>
+          <div class="form__row">
+            <div class="field">
+              <label for="sdt-doitac">Số điện thoại</label>
+              <input type="tel" id="sdt-doitac" name="sdt" autocomplete="tel" required>
             </div>
-            <div class="row justify-content-center">
-              <button type="submit"
-                class="btn btn-success mb-3 border-warning w-25">Gửi thông tin <i
-                  class="bi bi-arrow-right"></i></button>
+            <div class="field">
+              <label for="email-doitac">Email</label>
+              <input type="email" id="email-doitac" name="email" autocomplete="email" required>
             </div>
-          </form>
-        </div>
+          </div>
+          <div class="field">
+            <label for="message-doitac">Tin nhắn</label>
+            <textarea name="message" id="message-doitac" rows="3"></textarea>
+          </div>
+          <div class="form__foot">
+            <button type="submit" class="btn btn--solid btn--lg">Gửi thông tin</button>
+            <p class="form__help" id="doitac-help" aria-live="polite"></p>
+          </div>
+        </form>
       </div>
-    </div>
-  </div>
+    </section>
+  </main>
 
   <!-- FOOTER -->
-  <footer>
-    <div class="container-fluid bg-dark text-white py-4">
-      <div class="row">
-        <div class="col-md-4 align-content-center text-center">
-          <h5 class="text-warning"><img src="../logo.svg"
-              alt=""
-              class="me-1">TechFarm</h5>
-          <p class="fw-semibold text-warning text-uppercase">Giải pháp nông nghiệp hiện đại</p>
-        </div>
-
-        <div class="col-md-4 text-md-start align-content-center">
-          <p><i class="bi bi-geo-alt"></i> <span class="fw-bold">Địa chỉ:</span> Đường Hàn Thuyên, khu phố 6, Thủ Đức,
-            Hồ Chí Minh </p>
-          <p><i class="bi bi-telephone"></i><span class="fw-bold"> SĐT:</span> 0888450986</p>
-          <p><i class="bi bi-envelope"></i> <span class="fw-bold">Email:</span> 22521157@gm.uit.edu.vn </p>
-        </div>
-
-        <div class="col-md-2 mt-2">
-          <h5 class="text-warning text-uppercase">Liên kết</h5>
-          <ul class="list-unstyled">
-            <li>
-              <a href="./landing.html"
-                class="text-decoration-none text-white">Trang chủ</a>
-            </li>
-            <li>
-              <a href="../AboutUs/aboutus.html"
-                class="text-decoration-none text-white">Về chúng tôi</a>
-            </li>
-            <li>
-              <a href="../Product/product.html"
-                class="text-decoration-none text-white">Sản phẩm</a>
-            </li>
-            <li>
-              <a href="../Price/price.html"
-                class="text-decoration-none text-white">Giá</a>
-            </li>
-            <li>
-              <a href="../ContactUs/contactus.html"
-                class="text-decoration-none text-white ">Liên hệ</a>
-            </li>
-          </ul>
-        </div>
-
-        <div class="col-md-2">
-          <br>
-          <br>
-          <ul class="list-unstyled">
-            <li>
-              <a href="../News/news.html"
-                class="text-decoration-none text-white">Tin tức</a>
-            </li>
-            <li>
-              <a href="../Career/career.html"
-                class="text-decoration-none text-white">Việc làm</a>
-            </li>
-            <li>
-              <a href=""
-                class="text-decoration-none text-white">Điều khoản dịch vụ</a>
-            </li>
-            <li>
-              <a href=""
-                class="text-decoration-none text-white">Chính sách bảo mật</a>
-            </li>
-          </ul>
-        </div>
+  <footer class="foot">
+    <div class="container foot__grid">
+      <div class="foot__brand">
+        <a href="./landing.html" class="brand"><img src="../logo.svg" alt="" width="32" height="32"><span>TechFarm</span></a>
+        <p>Giải pháp nông nghiệp hiện đại</p>
       </div>
+
+      <address class="foot__contact">
+        <p><span>Địa chỉ</span>Chưa cập nhật</p>
+        <p><span>Điện thoại</span>Chưa cập nhật</p>
+        <p><span>Email</span><a href="mailto:lienhe@techfarm.example">lienhe@techfarm.example</a></p>
+      </address>
+
+      <nav class="foot__links" aria-label="Liên kết">
+        <h2>Liên kết</h2>
+        <ul>
+          <li><a href="./landing.html">Trang chủ</a></li>
+          <li><a href="../AboutUs/aboutus.html">Về chúng tôi</a></li>
+          <li><a href="../Product/product.html">Sản phẩm</a></li>
+          <li><a href="../Price/price.html">Giá</a></li>
+          <li><a href="../ContactUs/contactus.html">Liên hệ</a></li>
+        </ul>
+        <ul>
+          <li><a href="../News/news.html">Tin tức</a></li>
+          <li><a href="../Career/career.html">Việc làm</a></li>
+          <li><a href="">Điều khoản dịch vụ</a></li>
+          <li><a href="">Chính sách bảo mật</a></li>
+        </ul>
+      </nav>
+
+      <p class="foot__legal">Bản mẫu: giá, thông tin liên hệ và nội dung chỉ để minh họa. Ảnh: <a href="https://commons.wikimedia.org/wiki/File:PalouseFromSteptoeButteMay2023-1.jpg">Caleb Riston</a> (CC0), <a href="https://commons.wikimedia.org/wiki/File:Traditional_floating_vegetable_garden_34.jpg">Azimronnie</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Water_reflection_of_a_boy_feeding_hay_to_a_cow_in_a_paddy_field_at_golden_hour_in_Laos.jpg">Basile Morin</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Monteregie_farmland_aerial_1_2025.jpg">Hayden Soloviev</a> (CC BY 4.0), qua Wikimedia Commons.</p>
     </div>
   </footer>
 
-  <!-- BOOTSTRAP JS -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-    crossorigin="anonymous"></script>
-
-  <!-- JQUERY -->
-  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-
   <!-- CUSTOM SCRIPT -->
+  <script src="../site.js"></script>
   <script src="./landing.js"></script>
-
 </body>
 
 </html>

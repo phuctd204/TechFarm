@@ -1,17 +1,18 @@
 <div align="center">
 
-<img src="logo.svg" alt="TechFarm logo" width="90" />
+<img src="logo.svg" alt="Logo TechFarm" width="72" />
 
 # TechFarm
 
-**Nền tảng nông nghiệp thông minh — IoT, AI và tưới tiêu tự động cho nhà nông hiện đại.**
+**Nền tảng nông nghiệp thông minh: IoT, phần mềm truy vết nguồn gốc và AI dự báo cho người trồng.**
 
 Đồ án môn **IE104 – Internet và Công nghệ Web** · Trường Đại học Công nghệ Thông tin (UIT – ĐHQG-HCM)
 
+**Website:** https://techfarm.vercel.app
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?logo=bootstrap&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript_ES_Modules-F7DF1E?logo=javascript&logoColor=black)
 ![Vercel](https://img.shields.io/badge/Deploy-Vercel-000?logo=vercel&logoColor=white)
 
 </div>
@@ -20,85 +21,81 @@
 
 ## Giới thiệu
 
-TechFarm là website giới thiệu và bán dịch vụ công nghệ cho nông nghiệp. Người dùng có thể tìm hiểu giải pháp, xem bảng giá, đăng ký tài khoản, đặt mua dịch vụ và quản lý các dịch vụ đã mua.
+TechFarm giới thiệu và bán ba dịch vụ phần mềm (TraceGREEN, iOT-GREEN, BrainGREEN) cùng các thiết bị nông nghiệp (robot, hệ thống tưới, máy bay phun thuốc, quản lý đất). Người dùng xem sản phẩm, tính chi phí, đăng ký tài khoản và gửi yêu cầu đặt hàng.
 
-## Tính năng chính
+> **Đây là bản mẫu.** Giá, thông tin liên hệ, tin tuyển dụng và bài viết chỉ để minh họa. Trang web chưa có máy chủ: tài khoản lưu trong trình duyệt, các form chưa gửi dữ liệu đi đâu và báo rõ điều đó cho người dùng.
 
-- **Landing page** giới thiệu giải pháp: trồng trọt, chăn nuôi, thủy hải sản, AI trong nông nghiệp, cùng khu vực đối tác.
-- **Sản phẩm & Bảng giá** cho các gói dịch vụ IoT Monitoring, AI Analytics, Smart Irrigation.
-- **Tài khoản**: đăng ký, đăng nhập, trang quản lý tài khoản và dịch vụ đã mua.
-- **Mua dịch vụ**: luồng thanh toán/đặt mua.
-- **Nội dung**: Tin tức, Tuyển dụng, Về chúng tôi, Liên hệ.
-- Giao diện **responsive** dựa trên Bootstrap 5.
+## Trang và tính năng
 
-## Công nghệ
+| Trang | Nội dung |
+| ----- | -------- |
+| [Landing](Landing/landing.html) | Trang chủ, ba lớp giải pháp, **bảng tính chi phí** theo giá thật của trang Giá, form hợp tác |
+| [Sản phẩm](Product/product.html) | Thiết bị và dịch vụ phần mềm |
+| [Giá](Price/price.html) | Giá theo năm và giá thiết bị; nút đăng ký chuyển thẳng sang đặt hàng với đúng mục đã chọn |
+| [Đặt hàng](Purchase/purchase.html) | Tóm tắt đơn (đổi số lượng, bỏ mục) và form liên hệ. Không thu thông tin thẻ vì chưa có cổng thanh toán |
+| [Đăng ký](Register/register.html), [Đăng nhập](Login/login.html), [Tài khoản](Account/account.html) | Đăng ký, đăng nhập, xem dịch vụ, đăng xuất, xóa tài khoản (chạy trên trình duyệt, mật khẩu được băm SHA-256 kèm muối) |
+| [Tin tức](News/news.html), [Việc làm](Career/career.html), [Về chúng tôi](AboutUs/aboutus.html), [Liên hệ](ContactUs/contactus.html) | Bài viết kiến thức, vị trí mẫu, giới thiệu, form liên hệ |
 
-| Thành phần | Chi tiết |
-| ---------- | -------- |
-| Ngôn ngữ | HTML5, CSS3, JavaScript (ES Modules) |
-| Framework / thư viện | Bootstrap 5.3, Bootstrap Icons, jQuery |
-| Dữ liệu | Dữ liệu mẫu trong `services.js`, `user.js` (không có backend) |
-| Triển khai | Vercel (static hosting) |
+**Tài khoản thử:** `demo@techfarm.example` / `123456`, hoặc tự đăng ký.
+
+## Thiết kế
+
+Thiết kế dựng bằng skill [Hallmark](https://github.com/nutlope/hallmark) theo hướng riêng cho TechFarm: nền nâu đất, vàng lúa chín làm điểm nhấn (màu lấy từ logo), font Be Vietnam Pro (hỗ trợ đầy đủ tiếng Việt).
+
+- [tokens.css](tokens.css): màu, font, cỡ chữ, khoảng cách. Mọi trang chỉ dùng biến, không ghi màu trực tiếp.
+- [base.css](base.css): reset và quy tắc nền (focus, giảm chuyển động, không tràn ngang).
+- [site.css](site.css) và [site.js](site.js): thanh điều hướng, nút, form, chân trang, menu người dùng; dùng chung mọi trang.
+- Mỗi trang có file CSS riêng, nhỏ, chỉ chứa phần bố cục của trang đó.
+
+Kiểm tra bằng `sloplint` của Hallmark: không còn lỗi nặng trên cả 11 trang. Một số mục bỏ qua có ghi lý do ở dòng chú thích đầu `site.css`.
 
 ## Cấu trúc thư mục
 
-Mỗi trang nằm trong một thư mục riêng, gồm file HTML, CSS, JS (nếu có) và ảnh.
-
 ```
 .
-├── Landing/      # Trang chủ
-├── Product/      # Sản phẩm
-├── Price/        # Bảng giá
-├── Purchase/     # Mua dịch vụ
-├── Login/        # Đăng nhập
-├── Register/     # Đăng ký
-├── Account/      # Quản lý tài khoản
-├── News/         # Tin tức
-├── Career/       # Tuyển dụng
-├── AboutUs/      # Về chúng tôi
-├── ContactUs/    # Liên hệ
-├── services.js   # Dữ liệu dịch vụ mẫu
-├── user.js       # Dữ liệu người dùng mẫu
+├── Landing/ Product/ Price/ Purchase/ Register/ Login/ Account/
+├── News/ Career/ AboutUs/ ContactUs/     # mỗi trang một thư mục: HTML, CSS, JS (nếu có)
+├── assets/photos/    # ảnh Wikimedia có giấy phép mở (ghi nguồn ở chân trang)
+├── assets/           # favicon, logo-mark
+├── tokens.css  base.css  site.css  site.js
+├── auth.js           # đăng ký, đăng nhập, phiên (localStorage)
+├── services.js       # bảng giá mẫu dùng cho Tài khoản và Đặt hàng
+├── user.js           # tài khoản demo
 ├── logo.svg
-├── ColorTemplate.jpg   # Bảng màu thiết kế
-└── vercel.json   # Cấu hình redirect "/" → trang Landing
+└── vercel.json       # "/" chuyển tới trang Landing
 ```
 
 ## Chạy trên máy
 
-Dự án là web tĩnh, không cần cài đặt phụ thuộc. Do dùng ES Modules nên cần chạy qua một HTTP server (không mở trực tiếp bằng `file://`):
+Không cần cài gì. Vì dùng ES Modules, cần mở qua một HTTP server (không mở bằng `file://`):
 
 ```bash
 git clone https://github.com/phuctd204/TechFarm.git
 cd TechFarm
-
-# chọn một trong các cách
-npx serve .
-# hoặc
-python -m http.server 8000
+python -m http.server 8000     # hoặc: npx serve .
 ```
 
-Mở trình duyệt tại `http://localhost:3000` (serve) hoặc `http://localhost:8000` (python); trang chủ ở `/Landing/landing.html`.
+Mở `http://localhost:8000/Landing/landing.html`.
 
 ## Triển khai
 
-Website được deploy lên **Vercel** dưới dạng static site. File `vercel.json` chuyển đường dẫn `/` sang `/Landing/landing.html`.
+Trang tĩnh trên Vercel; `vercel.json` chuyển `/` sang `/Landing/landing.html`.
 
 ```bash
 npm i -g vercel
 vercel --prod
 ```
 
+## Ảnh và bản quyền
+
+Ảnh trong `assets/photos/` lấy từ Wikimedia Commons theo giấy phép mở (CC0, CC BY, CC BY-SA); tác giả được ghi ở chân từng trang dùng ảnh. Logo và ảnh đại diện thành viên (hình minh họa vẽ bằng SVG, không phải ảnh thật) là thiết kế riêng cho dự án. Chưa có ảnh sản phẩm thật: khi có, thay vào các hàng trên trang Sản phẩm và Landing.
+
 ## Thành viên nhóm
 
-Khoa Khoa học và Kỹ thuật Thông tin — ngành CNTT Việt-Nhật.
+Khoa Khoa học và Kỹ thuật Thông tin, ngành CNTT Việt-Nhật.
 
 | MSSV | Họ tên |
 | ---- | ------ |
 | 22521157 | Trần Dương Tấn Phước |
 | 22520955 | Nguyễn Anh Hải Ngọc |
 | 22521140 | Tạ Duy Phúc |
-
-## Ghi chú
-
-Đây là sản phẩm học tập; thông tin tài khoản trong `user.js` chỉ là dữ liệu mẫu, không phải dữ liệu thật.

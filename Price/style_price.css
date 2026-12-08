@@ -1,139 +1,22 @@
-header {
-    background-color: #343a40;
-}
-
-.navbar {
-    padding: 0.5rem 1rem;
-}
-
-.navbar-brand {
-    font-weight: bold;
-    color: #ffc107;
-    display: flex;
-    align-items: center;
-}
-
-.navbar-brand img {
-    height: 40px;
-    margin-right: 10px;
-}
-
-.navbar-nav .nav-item .nav-link {
-    color: #ffffff;
-    margin-right: 1rem;
-    transition: color 0.3s;
-}
-
-.navbar-nav .nav-item .nav-link:hover {
-    color: #ffc107;
-}
-
-.text-end .btn {
-    margin-left: 0.5rem;
-}
-
-h1{
-    text-align: center;
-    color:#73bf78;
-} 
-
-h2 {
-    font-size: 50px;
-}
-
-.hero {
-    background-image: url(images/khu-cong-nghe-cao-an-thai-nhin-tu-tren-cao..jpg);
-    background-size:cover;
-    background-repeat: no-repeat;
-    
-}
-
-.box-text{
-    background-color: rgba(255, 255, 255, 0.6);
-    width: 100%;
-    height: 100%;
-}
-
-/* Footer Styles */
-footer {
-    background-color: #343a40;
-    color: #ffffff;
-    padding: 2rem 1rem;
-}
-
-footer h5 {
-    color: #ffc107;
-    margin-bottom: 1rem;
-}
-
-footer p {
-    margin: 0.5rem 0;
-}
-
-footer .bi {
-    margin-right: 0.5rem;
-}
-
-footer a {
-    color: #ffffff;
-    text-decoration: none;
-    transition: color 0.3s;
-}
-
-footer a:hover {
-    color: #ffc107;
-}
-
-.pricing-section {
-    padding: 3rem 1rem;
-}
-
-.pricing-section h1 {
-    font-size: 2.5rem;
-    margin-bottom: 1rem;
-}
-
-.pricing-section p {
-    color: #000;
-    margin-bottom: 2rem;
-}
-
-.card {
-    border: 1px solid black;
-    border-radius: 10px;
-    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
-}
-
-.card h5 {
-    color: #003300;
-}
-
-.card .btn {
-    background-color: #ffc107;
-    color: #fff;
-    border: none;
-}
-
-.card .btn:hover {
-    background-color: #ff9800;
-}
-
-.sanpham {
-    border: 1px solid black;
-    padding: 10px;
-}
-
-.sp {
-    border: 1px solid black;
-    margin: 5px;
-    padding-bottom: 5px;
-}
-
-.content {
-    padding-top: 50px;
-    padding-left: 50px;
-}
-
-.content h3 {
-    color: green;
-}
+/* Price page: one row per plan, name, inclusions, price and action */
+.plans { padding-block: var(--section-gap-s); }
+.plans--alt { background: var(--color-paper-2); }
+.plans .section-head { margin-bottom: var(--space-xl); }
+.plan-list { margin: 0; padding: 0; list-style: none; }
+.plan { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--space-md) var(--gap-columns); align-items: start; padding-block: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); scroll-margin-top: calc(72px + var(--space-lg)); }
+.plan:last-child { border-bottom: var(--rule-hair) solid var(--color-rule); }
+.plan__name { grid-column: 1 / span 4; }
+.plan__name h3 { font-size: var(--text-2xl); font-weight: 800; line-height: 1.15; letter-spacing: var(--tracking-display); }
+.plan__name p { margin-top: var(--space-xs); color: var(--color-ink-2); }
+.plan__inc { grid-column: 5 / span 4; margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-xs); color: var(--color-ink-2); }
+.plan__inc li { padding-left: var(--space-lg); position: relative; }
+.plan__inc li::before { content: ""; position: absolute; left: 0; top: 0.7em; width: 10px; height: 2px; background: var(--color-accent); }
+.plan__buy { grid-column: 9 / span 4; display: grid; gap: var(--space-md); justify-items: start; }
+.plan--dev .plan__name { grid-column: 1 / span 8; }
+.plan--dev .plan__buy { grid-column: 9 / span 4; }
+.plan__price { display: flex; align-items: baseline; gap: var(--space-2xs); }
+.plan__price strong { font-family: var(--font-display); font-size: var(--text-display-s); font-weight: 800; line-height: 1; letter-spacing: var(--tracking-display); }
+.plan__price span { color: var(--color-muted); }
+.plans__note { margin-top: var(--space-lg); color: var(--color-ink-2); }
+.plans__note a { color: var(--color-accent); font-weight: 600; }
+@media (max-width: 60rem) { .plan__name, .plan__inc, .plan__buy, .plan--dev .plan__name, .plan--dev .plan__buy { grid-column: 1 / -1; } }

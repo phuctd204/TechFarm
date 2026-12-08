@@ -1,301 +1,151 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport"
-    content="width=device-width, initial-scale=1.0">
-  <title>Danh Mục Sản Phẩm</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css"
-    rel="stylesheet">
-  <link rel="stylesheet"
-    href="style_product.css">
-
-  <!-- Bootstrap icon -->
-  <link rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sản phẩm | TechFarm</title>
+  <meta name="description" content="Robot, hệ thống tưới và máy bay phun thuốc, cùng ba dịch vụ phần mềm TraceGREEN, iOT-GREEN và BrainGREEN.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="./style_product.css">
 </head>
-</head>
-
 <body>
-  <!-- HEADER -->
-  <header>
-    <nav class="navbar navbar-expand-sm navbar-dark bg-dark py-4">
-      <div class="container-fluid">
-        <a href="../Landing/landing.html"
-          class="navbar-brand ms-2 fw-bold text-warning">
-          <img src="../logo.svg"
-            alt="">
-          TechFarm
-        </a>
-        <button type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbar-Nav"
-          class="navbar-toggler">
-          <span class="navbar-toggler-icon"></span>
-        </button>
+  <a class="skip" href="#main">Bỏ qua điều hướng</a>
 
-        <div class="collapse navbar-collapse"
-          id="navbar-Nav">
-          <ul class="navbar-nav mx-auto">
-            <li class="nav-item active">
-              <a href="../Landing/landing.html"
-                class="nav-link active fs-6 me-3">
-                Trang chủ
-              </a>
-            </li>
-            <li class="nav-item active">
-              <a href="../News/news.html"
-                class="nav-link fs-6 me-3">
-                Tin tức
-              </a>
-            </li>
-            <li class="nav-item active">
-              <a href="../AboutUs/aboutus.html"
-                class="nav-link fs-6 me-3">
-                Về chúng tôi
-              </a>
-            </li>
-            <li class="nav-item active">
-              <a href="../Product/product.html"
-                class="nav-link fs-6 me-3">
-                Sản phẩm
-              </a>
-            </li>
-            <li class="nav-item active">
-              <a href="../Price/price.html"
-                class="nav-link fs-6 me-3">
-                Giá
-              </a>
-            </li>
-            <li class="nav-item active">
-              <a href="../ContactUs/contactus.html"
-                class="nav-link fs-6 me-3">
-                Liên hệ
-              </a>
-            </li>
-            <li class="nav-item active">
-              <a href="../Career/career.html"
-                class="nav-link fs-6 me-3">
-                Việc làm
-              </a>
-            </li>
-          </ul>
-          <div class="text-end"
-            id="auth-buttons">
-            <a type="button"
-              href="../Login/login.html"
-              class="btn btn-warning btn-info me-1 fw-semibold">Đăng nhập</a>
-            <a type="button"
-              href="../Register/register.html"
-              class="btn btn-warning btn-info fw-semibold">Đăng ký</a>
-          </div>
+  <!-- HEADER -->
+  <header class="nav">
+    <div class="container nav__bar">
+      <a href="../Landing/landing.html" class="brand">
+        <img src="../logo.svg" alt="" width="32" height="32">
+        <span>TechFarm</span>
+      </a>
+
+      <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="navbar-Nav">Menu</button>
+
+      <nav class="nav__menu" id="navbar-Nav" aria-label="Chính">
+        <ul class="nav__links">
+          <li><a href="../Landing/landing.html">Trang chủ</a></li>
+          <li><a href="../News/news.html">Tin tức</a></li>
+          <li><a href="../AboutUs/aboutus.html">Về chúng tôi</a></li>
+          <li><a href="../Product/product.html" aria-current="page">Sản phẩm</a></li>
+          <li><a href="../Price/price.html">Giá</a></li>
+          <li><a href="../ContactUs/contactus.html">Liên hệ</a></li>
+          <li><a href="../Career/career.html">Việc làm</a></li>
+        </ul>
+        <div class="nav__auth" id="auth-buttons">
+          <a href="../Login/login.html" class="btn btn--ghost">Đăng nhập</a>
+          <a href="../Register/register.html" class="btn btn--solid">Đăng ký</a>
         </div>
-      </div>
-    </nav>
+      </nav>
+    </div>
   </header>
 
-  <!-- HERO -->
-  <div class="title text-center container-fluid p-0 hero">
-    <div class="box-text p-4">
-      <h1 class=" display-2 fw-semibold">SẢN PHẨM</h1>
-      <p class="fs-4">Liên hệ ngay để nhận được thông tin chi tiết, mẫu thử và giải đáp các thắc mắc của bạn</p>
-    </div>
-  </div>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Sản phẩm và dịch vụ</h1>
+        <p>Ba thiết bị ngoài đồng và ba dịch vụ phần mềm đi kèm.</p>
+      </div>
+    </section>
 
-  <div class="container my-3">
-    <!-- Product Cards -->
-    <h2>Sản phẩm</h2>
-    <div class="row">
-      <div class="col-md-4 mb-4">
-        <div class="product-card">
-          <div class="col">
-            <div class="row">
-              <img src="image/istockphoto-1382273499-170667a.jpg"
-                alt="Robot nông nghiệp thông minh">
-            </div>
-            <div class="row">
-              <div class="card-body">
-                <h5>Robot nông nghiệp thông minh</h5>
-                <p>Nhận diện và phân loại: Với AI, robot có thể nhận diện chính xác từng loại cây trồng,
-                  phân biệt cây khỏe mạnh và cây bị bệnh, thậm chí còn xác định được giống cây trồng.
-                  Qua thời gian, robot có thể tự học hỏi và thích ứng với các điều kiện môi trường
-                  khác nhau, tối ưu hóa quá trình làm việc. Bên cạnh đó nông dân có thể điều khiển và
-                  giám sát robot từ xa qua điện thoại di động hoặc máy tính.</p>
-                <a href="../Price/price.html#robotnongnghiep"
-                  class="btn">Báo giá</a>
-              </div>
-            </div>
-          </div>
-        </div>
+    <section class="list" aria-labelledby="dev-h">
+      <div class="container list__grid">
+        <h2 id="dev-h" class="section-head">Thiết bị</h2>
+        <ul class="rows">
+        <li class="row" id="p-robotnongnghiep">
+          <h3>Robot nông nghiệp thông minh</h3>
+          <p>Nhận diện từng loại cây, phân biệt cây khỏe và cây bị bệnh. Điều khiển và giám sát từ xa qua điện thoại hoặc máy tính.</p>
+          <a class="link" href="../Price/price.html#robotnongnghiep">Xem giá</a>
+        </li>
+        <li class="row" id="p-hethongtuoitieu">
+          <h3>Hệ thống tưới nước thông minh</h3>
+          <p>Thu thập nhiệt độ, độ ẩm và ánh sáng trong nhà kính, rồi tự điều chỉnh tưới, chiếu sáng và thông gió.</p>
+          <a class="link" href="../Price/price.html#hethongtuoitieu">Xem giá</a>
+        </li>
+        <li class="row" id="p-dronegreen">
+          <h3>DroneGREEN, máy bay phun thuốc không người lái</h3>
+          <p>Phun thuốc đúng vị trí, bớt lãng phí. Chụp ảnh cây trồng để phát hiện sớm sâu bệnh.</p>
+          <a class="link" href="../Price/price.html#dronegreen">Xem giá</a>
+        </li>
+        </ul>
       </div>
-      <div class="col-md-4 mb-4">
-        <div class="product-card">
-          <div class="col">
-            <div class="row">
-              <img src="image/he-thong-tuoi-3.jpg"
-                alt="Hệ thống nhà kính">
-            </div>
-            <div class="row">
-              <div class="card-body">
-                <h5>Hệ thống tưới nước thông minh</h5>
-                <p>Dự báo và điều chỉnh:Có thể dự báo được thời tiết, sâu bệnh và các yếu tố ảnh hưởng
-                  đến cây trồng, từ đó điều chỉnh hệ thống tưới tiêu, chiếu sáng, thông gió một cách
-                  tự động. IoT thu thập dữ liệu về nhiệt độ, độ ẩm, ánh sáng,... trong nhà kính, AI sẽ
-                  phân tích dữ liệu này để đưa ra những quyết định tối ưu nhất. Ngoài ra hệ thống có
-                  thể tự động điều chỉnh để sử dụng năng lượng hiệu quả nhất, giảm chi phí sản xuất.
-                </p>
-                <a href="../Price/price.html#hethongtuoitieu"
-                  class="btn">Báo giá</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+    </section>
 
-      <div class="col-md-4 mb-4">
-        <div class="product-card">
-          <div class="col">
-            <div class="row">
-              <img src="image/RPDJI-Agras-MG-1P-Banner-Offical-600.jpg"
-                alt="Drone nông nghiệp">
-            </div>
-            <div class="row">
-              <div class="card-body">
-                <h5>DroneGREEN - Máy bay phun thuốc không người lái thông minh</h5>
-                <p>Máy bay có thể xác định chính xác vị trí cần phun thuốc, tránh lãng phí và bảo vệ môi
-                  trường, thu thập dữ liệu về tình hình cây trồng, sâu bệnh, giúp nông dân phát hiện
-                  sớm các vấn đề và phân tích hình ảnh thu được từ máy bay để đánh giá sức khỏe của
-                  cây trồng, phát hiện các dấu hiệu bất thường.
-                </p>
-                <a href="../Price/price.html#dronegreen"
-                  class="btn">Báo giá</a>
-              </div>
-            </div>
-          </div>
-        </div>
+    <figure class="band">
+      <img src="../assets/photos/delta.jpg" width="1920" height="1280" loading="lazy" alt="Nhìn từ trên cao: những kênh nước uốn quanh các thửa ruộng ghép như tấm vải">
+    </figure>
+
+    <section class="list" aria-labelledby="svc-h">
+      <div class="container list__grid">
+        <h2 id="svc-h" class="section-head">Dịch vụ phần mềm</h2>
+        <ul class="rows">
+        <li class="row" id="s-tracegreen">
+          <div><h3>TraceGREEN</h3><p class="row__sub">Truy vết nguồn gốc sản phẩm</p></div>
+          <p>Quét mã QR để xem hành trình của sản phẩm từ trang trại đến bàn ăn, giúp người mua yên tâm về nguồn gốc.</p>
+          <a class="link" href="../Price/price.html#tracegreen">Xem giá</a>
+        </li>
+        <li class="row" id="s-iotgreen">
+          <div><h3>iOT-GREEN</h3><p class="row__sub">Quản lý hệ thống IoT cho nông nghiệp</p></div>
+          <p>Theo dõi nhiệt độ, độ ẩm, ánh sáng bằng cảm biến và điều khiển tưới tiêu tự động trong một nơi.</p>
+          <a class="link" href="../Price/price.html#iotgreen">Xem giá</a>
+        </li>
+        <li class="row" id="s-braingreen">
+          <div><h3>BrainGREEN</h3><p class="row__sub">AI phân tích, dự báo năng suất và thị trường</p></div>
+          <p>Phân tích đất, khí hậu, dự báo sâu bệnh để bạn tối ưu sản xuất và nắm cơ hội thị trường.</p>
+          <a class="link" href="../Price/price.html#braingreen">Xem giá</a>
+        </li>
+        </ul>
       </div>
-    </div>
-    <div class="dichvu">
-      <h2>Dịch vụ</h2>
-      <div class="row justify-content-center my-4">
-        <div class="col-sm-4">
-          <h4>TraceGREEN</h4>
-          <h5>Dịch vụ truy vết nguồn gốc sản phẩm</h5>
-          <p>Khám phá hành trình của sản phẩm cùng traceGREEN. Truy xuất nguồn gốc, đảm bảo an toàn thực phẩm.
-            Giải pháp truy xuất nguồn gốc nông sản hàng đầu, giúp người tiêu dùng yên tâm về chất lượng và
-            nguồn gốc sản phẩm. Chỉ cần quét mã QR, bạn sẽ biết được hành trình của sản phẩm từ trang trại
-            đến bàn ăn.</p>
-          <a href="../Price/price.html#tracegreen"
-            class="btn btn-success">Báo giá</a>
-        </div>
-        <div class="col-sm-4">
-          <img src="image/Aq2k_truy-xuat.jpg">
-        </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta__in">
+        <h2 class="section-head">Cần mẫu thử hoặc tư vấn?</h2>
+        <a class="btn btn--solid btn--lg" href="../ContactUs/contactus.html">Liên hệ tư vấn</a>
       </div>
-      <div class="row justify-content-center my-4">
-        <div class="col-sm-4">
-          <img src="image/he-thong-tuoi-cay-hen-gio-thong-minh.jpg">
-        </div>
-        <div class="col-sm-4">
-          <h4>iOT-GREEN</h4>
-          <h5>Quản lí hệ thống iOT cho nông nghiệp</h5>
-          <p>Hệ thống của chúng tôi giúp bạn quản lý toàn diện các hoạt động nông nghiệp, từ tưới tiêu tự động
-            đến giám sát sức khỏe cây trồng. Với các cảm biến hiện đại, bạn có thể theo dõi nhiệt độ, độ ẩm,
-            ánh sáng và nhiều yếu tố khác ảnh hưởng đến cây trồng. Dễ dàng sử dụng, hiệu quả cao, giúp bạn
-            tiết kiệm thời gian và tăng lợi nhuận.</p>
-          <a href="../Price/price.html#iotgreen"
-            class="btn btn-success">Báo giá</a>
-        </div>
-      </div>
-      <div class="row justify-content-center my-4">
-        <div class="col-sm-4">
-          <h4>BrainGREEN</h4>
-          <h5>Hệ thống AI thông minh phân tích, dự báo năng suất và thị trường</h5>
-          <p>Hệ thống AI của chúng tôi cung cấp các giải pháp thông minh, giúp bạn tối ưu hóa quá trình sản
-            xuất, dự báo chính xác năng suất và nắm bắt cơ hội thị trường. Từ phân tích đất, khí hậu đến dự
-            báo sâu bệnh, AI sẽ là người bạn đồng hành tin cậy của bạn trên mọi cánh đồng.</p>
-          <a href="../Price/price.html#braingreen"
-            class="btn btn-success">Báo giá</a>
-        </div>
-        <div class="col-sm-4">
-          <img src="image/12-giai-phap-tuoi-nuoc-tu-dong-thong-minh.jpg">
-        </div>
-      </div>
-    </div>
-  </div>
+    </section>
+  </main>
 
   <!-- FOOTER -->
-  <footer>
-    <div class="container-fluid bg-dark text-white py-4">
-      <div class="row">
-        <div class="col-md-4 align-content-center text-center">
-          <h5 class="text-warning"><img src="../logo.svg"
-              alt=""
-              class="me-1">TechFarm</h5>
-          <p class="fw-semibold text-warning text-uppercase">Giải pháp nông nghiệp hiện đại</p>
-        </div>
-
-        <div class="col-md-4 text-md-start align-content-center">
-          <p><i class="bi bi-geo-alt"></i> <span class="fw-bold">Địa chỉ:</span> Đường Hàn Thuyên, khu phố 6, Thủ Đức,
-            Hồ Chí Minh </p>
-          <p><i class="bi bi-telephone"></i><span class="fw-bold"> SĐT:</span> 0888450986</p>
-          <p><i class="bi bi-envelope"></i> <span class="fw-bold">Email:</span> 22521157@gm.uit.edu.vn </p>
-        </div>
-
-        <div class="col-md-2 mt-2">
-          <h5 class="text-warning text-uppercase">Liên kết</h5>
-          <ul class="list-unstyled">
-            <li>
-              <a href="../Landing/landing.html"
-                class="text-decoration-none text-white">Trang chủ</a>
-            </li>
-            <li>
-              <a href="../AboutUs/aboutus.html"
-                class="text-decoration-none text-white">Về chúng tôi</a>
-            </li>
-            <li>
-              <a href="../Product/product.html"
-                class="text-decoration-none text-white">Sản phẩm</a>
-            </li>
-            <li>
-              <a href="../Price/price.html"
-                class="text-decoration-none text-white">Giá</a>
-            </li>
-            <li>
-              <a href="../ContactUs/contactus.html"
-                class="text-decoration-none text-white ">Liên hệ</a>
-            </li>
-          </ul>
-        </div>
-
-        <div class="col-md-2">
-          <br>
-          <br>
-          <ul class="list-unstyled">
-            <li>
-              <a href="../News/news.html"
-                class="text-decoration-none text-white">Tin tức</a>
-            </li>
-            <li>
-              <a href="../Career/career.html"
-                class="text-decoration-none text-white">Việc làm</a>
-            </li>
-            <li>
-              <a href=""
-                class="text-decoration-none text-white">Điều khoản dịch vụ</a>
-            </li>
-            <li>
-              <a href=""
-                class="text-decoration-none text-white">Chính sách bảo mật</a>
-            </li>
-          </ul>
-        </div>
+  <footer class="foot">
+    <div class="container foot__grid">
+      <div class="foot__brand">
+        <a href="../Landing/landing.html" class="brand"><img src="../logo.svg" alt="" width="32" height="32"><span>TechFarm</span></a>
+        <p>Giải pháp nông nghiệp hiện đại</p>
       </div>
+
+      <address class="foot__contact">
+        <p><span>Địa chỉ</span>Chưa cập nhật</p>
+        <p><span>Điện thoại</span>Chưa cập nhật</p>
+        <p><span>Email</span><a href="mailto:lienhe@techfarm.example">lienhe@techfarm.example</a></p>
+      </address>
+
+      <nav class="foot__links" aria-label="Liên kết">
+        <h2>Liên kết</h2>
+        <ul>
+          <li><a href="../Landing/landing.html">Trang chủ</a></li>
+          <li><a href="../AboutUs/aboutus.html">Về chúng tôi</a></li>
+          <li><a href="../Product/product.html">Sản phẩm</a></li>
+          <li><a href="../Price/price.html">Giá</a></li>
+          <li><a href="../ContactUs/contactus.html">Liên hệ</a></li>
+        </ul>
+        <ul>
+          <li><a href="../News/news.html">Tin tức</a></li>
+          <li><a href="../Career/career.html">Việc làm</a></li>
+          <li><a href="">Điều khoản dịch vụ</a></li>
+          <li><a href="">Chính sách bảo mật</a></li>
+        </ul>
+      </nav>
+
+      <p class="foot__legal">Bản mẫu: giá, thông tin liên hệ và nội dung chỉ để minh họa. Ảnh: <a href="https://commons.wikimedia.org/wiki/File:San_Joaquin_Delta_Aerial_2.jpg">formulanone</a> (CC BY-SA 2.0), qua Wikimedia Commons.</p>
     </div>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../site.js"></script>
 </body>
 
 </html>

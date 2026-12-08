@@ -1,520 +1,173 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport"
-    content="width=device-width, initial-scale=1.0">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-    rel="stylesheet"
-    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-    crossorigin="anonymous">
-  <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/MaterialDesign-Webfont/5.3.45/css/materialdesignicons.css"
-    integrity="sha256-NAxhqDvtY0l4xn+YVa6WjAcmd94NNfttjNsDmNatFVc="
-    crossorigin="anonymous" />
-  <link rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
-  <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
-    integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
-    crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js"
-    integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
-    crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js"
-    integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
-    crossorigin="anonymous"></script>
-  <link rel="stylesheet"
-    href="style_career.css">
-  <title>Career</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Việc làm | TechFarm</title>
+  <meta name="description" content="Ba vị trí mẫu: kỹ sư chế tạo máy, kỹ sư nông nghiệp và nhân viên kinh doanh giải pháp IoT.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="./style_career.css">
 </head>
-
 <body>
-  <!-- HEADER -->
-  <header>
-    <nav class="navbar navbar-expand-sm navbar-dark bg-dark py-4">
-      <div class="container-fluid">
-        <a href="../Landing/landing.html"
-          class="navbar-brand ms-2 fw-bold text-warning">
-          <img src="../logo.svg"
-            alt="">
-          TechFarm
-        </a>
-        <button type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbar-Nav"
-          class="navbar-toggler">
-          <span class="navbar-toggler-icon"></span>
-        </button>
+  <a class="skip" href="#main">Bỏ qua điều hướng</a>
 
-        <div class="collapse navbar-collapse"
-          id="navbar-Nav">
-          <ul class="navbar-nav mx-auto">
-            <li class="nav-item active">
-              <a href="../Landing/landing.html"
-                class="nav-link active fs-6 me-3">
-                Trang chủ
-              </a>
-            </li>
-            <li class="nav-item active">
-              <a href="../News/news.html"
-                class="nav-link fs-6 me-3">
-                Tin tức
-              </a>
-            </li>
-            <li class="nav-item active">
-              <a href="../AboutUs/aboutus.html"
-                class="nav-link fs-6 me-3">
-                Về chúng tôi
-              </a>
-            </li>
-            <li class="nav-item active">
-              <a href="../Product/product.html"
-                class="nav-link fs-6 me-3">
-                Sản phẩm
-              </a>
-            </li>
-            <li class="nav-item active">
-              <a href="../Price/price.html"
-                class="nav-link fs-6 me-3">
-                Giá
-              </a>
-            </li>
-            <li class="nav-item active">
-              <a href="../ContactUs/contactus.html"
-                class="nav-link fs-6 me-3">
-                Liên hệ
-              </a>
-            </li>
-            <li class="nav-item active">
-              <a href="../Career/career.html"
-                class="nav-link fs-6 me-3">
-                Việc làm
-              </a>
-            </li>
-          </ul>
-          <div class="text-end"
-            id="auth-buttons">
-            <a type="button"
-              href="../Login/login.html"
-              class="btn btn-warning btn-info me-1 fw-semibold">Đăng nhập</a>
-            <a type="button"
-              href="../Register/register.html"
-              class="btn btn-warning btn-info fw-semibold">Đăng ký</a>
-          </div>
+  <!-- HEADER -->
+  <header class="nav">
+    <div class="container nav__bar">
+      <a href="../Landing/landing.html" class="brand">
+        <img src="../logo.svg" alt="" width="32" height="32">
+        <span>TechFarm</span>
+      </a>
+
+      <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="navbar-Nav">Menu</button>
+
+      <nav class="nav__menu" id="navbar-Nav" aria-label="Chính">
+        <ul class="nav__links">
+          <li><a href="../Landing/landing.html">Trang chủ</a></li>
+          <li><a href="../News/news.html">Tin tức</a></li>
+          <li><a href="../AboutUs/aboutus.html">Về chúng tôi</a></li>
+          <li><a href="../Product/product.html">Sản phẩm</a></li>
+          <li><a href="../Price/price.html">Giá</a></li>
+          <li><a href="../ContactUs/contactus.html">Liên hệ</a></li>
+          <li><a href="../Career/career.html" aria-current="page">Việc làm</a></li>
+        </ul>
+        <div class="nav__auth" id="auth-buttons">
+          <a href="../Login/login.html" class="btn btn--ghost">Đăng nhập</a>
+          <a href="../Register/register.html" class="btn btn--solid">Đăng ký</a>
         </div>
-      </div>
-    </nav>
+      </nav>
+    </div>
   </header>
 
-  <!-- HERO -->
-  <div class="title text-center container-fluid p-0 hero">
-    <div class="box-text p-4">
-      <h1 class=" display-2 fw-semibold">THAM GIA CÙNG CHÚNG TÔI</h1>
-      <p class="fs-4">Với nhiệt huyết và sứ mệnh mang nông nghiệp Việt Nam phát triển sánh ngang thế giới</p>
-      <p class="fs-4">Trải nghiệm, nghiên cứu và làm việc với công nghệ cao</p>
-    </div>
-  </div>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Tham gia cùng chúng tôi</h1>
+        <p>Làm việc với công nghệ cao cho nền nông nghiệp Việt Nam.</p>
+      </div>
+    </section>
 
-
-  <div class="container my-3">
-    <div class="noidung">
-      <div class="gioithieu">
-        <h2>Về công ty chúng tôi</h2>
-        <div class="row justify-content-center">
-          <div class="col-md-6">
-            <p><span style="color: #f7c328; font-size: 25px;"><b>TechFarm </b></span>- hành trình bắt đầu từ một giấc mơ
-              về một nền nông nghiệp xanh, sạch và hiệu quả. Với sứ mệnh mang đến cuộc sống tốt đẹp hơn cho con người và
-              hành tinh, TechFarm đã không ngừng nỗ lực để tạo ra những đột phá trong lĩnh vực nông nghiệp công nghệ
-              cao.</p>
-            <p><span style="color: #f7c328; font-size: 25px;"><b>TechFarm </b></span>tự hào là đơn vị tiên phong trong
-              việc ứng dụng các công nghệ tiên tiến như trí tuệ nhân tạo, Internet of Things, và robot vào nông nghiệp.
-              Các sản phẩm và dịch vụ của TechFarm giúp nông dân tăng năng suất, tiết kiệm chi phí, và giảm thiểu tác
-              động tiêu cực đến môi trường. Chúng tôi cam kết đồng hành cùng nông dân trên mọi bước đường, từ khâu sản
-              xuất đến tiêu thụ.</p>
-          </div>
-          <div class="col-md-4">
-            <img src="images/CDS-trong-NoN-1170x700.jpg"
-              alt="">
-          </div>
+    <section class="block" aria-labelledby="about-h">
+      <div class="container block__grid">
+        <h2 id="about-h" class="section-head">Về TechFarm</h2>
+        <div class="block__body prose">
+          <p>TechFarm ứng dụng trí tuệ nhân tạo, Internet vạn vật và robot vào nông nghiệp, để nông dân tăng năng suất, tiết kiệm chi phí và giảm tác động đến môi trường.</p>
+          <p>Chúng tôi muốn đồng hành cùng nông dân từ khâu sản xuất đến tiêu thụ.</p>
         </div>
       </div>
-      <div class="vanhoacty">
-        <h2>Văn hoá và Môi trường làm việc</h2>
-        <div class="row justify-content-center">
-          <div class="col-md-4">
-            <img src="images/nganh-nong-nghiep-220230524220729.png">
-          </div>
-          <div class="col-md-4">
-            <p>Trong một không gian làm việc hiện đại, trang bị những công nghệ tiên tiến nhất, các nhà khoa học, kỹ sư
-              và nông dân lại cùng nhau làm việc, trao đổi kinh nghiệm. Mỗi ngày, họ đều tìm kiếm những giải pháp mới để
-              giải quyết những vấn đề thực tế của nông dân.</p>
-            <p><b>Vườn thực nghiệm</b> không chỉ là nơi để thử nghiệm các giống cây trồng mới, các công nghệ tưới tiêu
-              hiện đại, mà còn là nơi để các ý tưởng được hiện thực hóa. Tại đây, các nhà khoa học, kỹ sư và nông dân
-              cùng nhau làm việc, quan sát, đánh giá và rút ra những bài học kinh nghiệm quý báu.</p>
-          </div>
-        </div>
-        <div class="row justify-content-center">
-          <div class="col-md-4">
-            <p><b>Phòng lab nghiên cứu</b> là trái tim của công ty. Tại đây, các nhà khoa học không ngừng khám phá, sáng
-              tạo và thử nghiệm những ý tưởng mới. Mỗi ngày đều là một cơ hội để tạo ra những đột phá, để đưa nông
-              nghiệp Việt Nam lên một tầm cao mới. Tinh thần đổi mới được khuyến khích và tôn vinh, tạo điều kiện cho
-              nhân viên phát triển tối đa khả năng của bản thân.</p>
-          </div>
-          <div class="col-md-4">
-            <img src="images/66e3b670ea340d6b4329ab8c_01_high.jpg">
-          </div>
-        </div>
-        <div class="row justify-content-center">
-          <div class="col-md-4">
-            <img src="images/sinh-vien-truong-CD-co-khi-nong-nghiep-trong-gio-thuc-hanh-1.jpg">
-          </div>
-          <div class="col-md-4">
-            <p><b>Xưởng thi công máy</b> là nơi những ý tưởng thiết kế được biến thành hiện thực. Các kỹ sư tài năng,
-              với sự hỗ trợ của máy móc hiện đại, đã tạo ra những sản phẩm độc đáo, đáp ứng nhu cầu thực tế của nông
-              dân. Môi trường làm việc tại xưởng luôn tràn đầy năng lượng và sự sáng tạo.</p>
-            <p><span style="color: #f7c328;"><b>TechFarm</b> </span>với văn hóa làm việc năng động, sáng tạo, nơi mà mỗi
-              cá nhân đều có cơ hội đóng góp vào sự phát triển của ngành nông nghiệp nước nhà. Đó là nơi mà khoa học và
-              thực tiễn được kết hợp hài hòa.</p>
-          </div>
+    </section>
+
+    <section class="block block--alt" aria-labelledby="jobs-h">
+      <div class="container block__grid">
+        <h2 id="jobs-h" class="section-head">Vị trí mẫu</h2>
+        <div class="block__body">
+          <p class="notice">Bản mẫu: đây là các mô tả công việc minh họa, chưa phải tin tuyển dụng thật.</p>
+          <details class="disc">
+            <summary>Kỹ sư chế tạo máy</summary>
+            <div class="disc__body">
+              <h3>Công việc</h3><ul><li>Dùng NX hoặc Pro-E CAD để thiết kế sản phẩm điện tử (phần cơ khí).</li><li>Tham gia trực tiếp các dự án thiết kế cơ khí hoặc kiểu dáng.</li><li>Nhận thông tin dự án, triển khai và báo cáo.</li></ul>
+              <h3>Yêu cầu</h3><ul><li>Dùng thành thạo NX hoặc Pro-E CAD.</li><li>Chuyên ngành cơ khí.</li><li>Đã tham gia thiết kế cơ khí hoặc kiểu dáng cho ít nhất 5 mẫu sản phẩm.</li><li>Hơn 10 năm phát triển cơ khí cho thiết bị nông nghiệp.</li></ul>
+              <h3>Quyền lợi</h3><ul><li>Lương 10.000.000 đến 20.000.000 đồng/tháng, chốt theo năng lực khi phỏng vấn.</li><li>Thưởng tháng 13 và thưởng hiệu quả công việc.</li></ul>
+              <h3>Địa điểm</h3><p>Khu công nghệ cao, Thủ Đức, TP Hồ Chí Minh</p>
+              <h3>Thời gian làm việc</h3><p>Thứ hai đến thứ sáu, 08:00 đến 17:00.</p>
+              <a class="btn btn--solid" href="#apply">Ứng tuyển</a>
+            </div>
+          </details>
+          <details class="disc">
+            <summary>Kỹ sư nông nghiệp</summary>
+            <div class="disc__body">
+              <h3>Công việc</h3><ul><li>Trồng và chăm sóc cây từ gieo hạt đến thu hoạch.</li><li>Tưới tiêu, bón phân, phun thuốc bảo vệ thực vật đúng quy trình.</li><li>Theo dõi sức khỏe cây, kiểm tra sâu bệnh và xử lý kịp thời.</li><li>Tham gia thử nghiệm phương pháp mới để cải thiện chất lượng và sản lượng.</li></ul>
+              <h3>Yêu cầu</h3><ul><li>Tốt nghiệp nông nghiệp, trồng trọt hoặc ngành liên quan; nhận kỹ sư mới ra trường.</li><li>Biết cơ bản về kỹ thuật trồng dưa lưới, phân bón và thuốc bảo vệ thực vật.</li><li>Làm việc nhóm tốt, chịu được áp lực.</li></ul>
+              <h3>Quyền lợi</h3><ul><li>Lương 8.000.000 đến 15.000.000 đồng/tháng, chốt theo năng lực khi phỏng vấn.</li><li>Thưởng tháng 13 và thưởng hiệu quả công việc.</li></ul>
+              <h3>Địa điểm</h3><p>Thị trấn Lạc Dương, TP Đà Lạt, Lâm Đồng</p>
+              <h3>Thời gian làm việc</h3><p>Thứ hai đến thứ sáu, 08:00 đến 17:00.</p>
+              <a class="btn btn--solid" href="#apply">Ứng tuyển</a>
+            </div>
+          </details>
+          <details class="disc">
+            <summary>Nhân viên kinh doanh giải pháp nông nghiệp IoT</summary>
+            <div class="disc__body">
+              <h3>Công việc</h3><ul><li>Tìm kiếm và mở rộng quan hệ với khách hàng cần giải pháp nông nghiệp, thủy hải sản.</li><li>Đàm phán và ký hợp đồng bán hàng.</li><li>Giới thiệu sản phẩm, lắng nghe và xử lý yêu cầu của khách.</li><li>Phối hợp với các phòng ban trong công ty.</li></ul>
+              <h3>Yêu cầu</h3><ul><li>Ưu tiên có 1 năm bán hàng nhà kính, hệ thống tưới, phân bón hoặc máy nông nghiệp.</li><li>Tiếng Anh cơ bản, thành thạo Word, Excel, PowerPoint.</li><li>Giao tiếp, đàm phán và thuyết trình tốt.</li></ul>
+              <h3>Quyền lợi</h3><ul><li>Lương cứng 7.000.000 đến 12.000.000 đồng cộng hoa hồng, theo kinh nghiệm.</li><li>Cấp thiết bị làm việc, đóng đầy đủ BHXH, BHTN.</li><li>Teambuilding và hoạt động hằng tuần.</li></ul>
+              <h3>Địa điểm</h3><p>Lạc Dương, Đà Lạt hoặc Thủ Đức, TP Hồ Chí Minh</p>
+              <h3>Thời gian làm việc</h3><p>Thứ hai đến thứ sáu, 08:00 đến 17:00.</p>
+              <a class="btn btn--solid" href="#apply">Ứng tuyển</a>
+            </div>
+          </details>
         </div>
       </div>
-      <div class="job">
-        <h2>Chúng tôi cần bạn</h2>
-        <div class="accordion">
-          <div class="card">
-            <div class="card-header"
-              id="headingOne">
-              <div class="row justify-content-between">
-                <div class="col-md-4">
-                  <h3>Kỹ Sư Chế Tạo Máy</h3>
-                </div>
-                <div class="col-md-2">
-                  <button class="btn btn-primary"
-                    data-toggle="collapse"
-                    data-target="#collapseOne"
-                    aria-expanded="true"
-                    aria-controls="collapseOne">Tìm hiểu thêm</button>
-                </div>
-              </div>
-            </div>
-            <div id="collapseOne"
-              class="collapse"
-              aria-labelledby="headingOne"
-              data-parent="#accordion">
-              <div class="card-body">
-                <div class="row">
-                  <div class="col-md-8">
-                    <h4><b>Mô tả công việc</b></h4>
-                    <p>-Sử dụng Tool NX hoặc Pro-E CAD thiết kế sản phẩm điện tử (mảng cơ khí)
-                      <br>-Tham gia trực tiếp các dự án thiết kế cơ khí hoặc kiểu dáng
-                      <br>-Nhận thông tin dự án, triển khai, và báo cáo
-                      <br>-Thực hiện theo yêu cầu của cấp trên
-                    </p>
-                    <h4><b>Yêu cầu ứng viên</b></h4>
-                    <p>- Nội dung cơ bản:
-                      <br>. Sử dụng Tool NX hoặc Pro-E CAD
-                      <br>. Chuyên ngành cơ khí
-                      <br>. Tham gia trực tiếp thiết kế cơ khí hoặc kiểu dáng trong quá trình phát triển ít nhất 5 mẫu
-                      sản phẩm
-                      <br>- Kinh nghiệm: Trên 10 năm phát triển cơ khí cho thiết bị nông nghiệp
-                    </p>
-                    <h4><b>Quyền lợi</b></h4>
-                    <p>- Mức lương: từ 10.000.000 - 20.000.000 triệu/tháng. (Chốt theo năng lực khi phỏng vấn)
-                      <br>- Thưởng tháng 13, thưởng hiệu quả công việc.
-                      <br>- Quyền lợi chung theo quy định của công ty.
-                    </p>
-                  </div>
-                  <div class="col-md-4">
-                    <h4><b>Địa điểm</b></h4>
-                    <p>Khu công nghệ cao, Thủ Đức, TP Hồ Chí Minh</p>
-                    <h4><b>Thời gian làm việc</b></h4>
-                    <p>Thứ 2 - Thứ 6 (từ 08:00 đến 17:00)</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="card">
-            <div class="card-header"
-              id="headingTwo">
-              <div class="row justify-content-between">
-                <div class="col-md-4">
-                  <h3>Kỹ Sư Nông Nghiệp</h3>
-                </div>
-                <div class="col-md-2">
-                  <button class="btn btn-primary collapsed"
-                    data-toggle="collapse"
-                    data-target="#collapseTwo"
-                    aria-expanded="false"
-                    aria-controls="collapseTwo">Tìm hiểu thêm</button>
-                </div>
-              </div>
-            </div>
-            <div id="collapseTwo"
-              class="collapse"
-              aria-labelledby="headingTwo"
-              data-parent="#accordion">
-              <div class="card-body">
-                <div class="row">
-                  <div class="col-md-8">
-                    <h4><b>Mô tả công việc</b></h4>
-                    <p>- Tham gia vào quá trình trồng và chăm sóc cây giống từ giai đoạn gieo hạt đến khi thu hoạch.
-                      <br>- Thực hiện các công việc tưới tiêu, bón phân, phun thuốc bảo vệ thực vật đúng quy trình kỹ
-                      thuật.
-                      <br>- Theo dõi tình trạng sức khỏe của cây, kiểm tra sâu bệnh và đưa ra biện pháp phòng ngừa, xử
-                      lý kịp thời.
-                      <br>- Tham gia vào nghiên cứu và thử nghiệm các phương pháp mới để cải thiện chất lượng và sản
-                      lượng.
-                      <br>- Phối hợp với đội ngũ trong các công việc liên quan.
-                    </p>
-                    <h4><b>Yêu cầu ứng viên</b></h4>
-                    <p>- Tốt nghiệp chuyên ngành Nông nghiệp, Trồng trọt hoặc các ngành liên quan.
-                      <br>- Chấp nhận kỹ sư mới ra trường có đam mê và tinh thần ham học hỏi.
-                      <br>- Có kiến thức cơ bản về các kỹ thuật trồng dưa lưới, phân bón và thuốc bảo vệ thực vật.
-                      <br>- Khả năng làm việc nhóm tốt, chịu được áp lực công việc, và có trách nhiệm cao.
-                    </p>
-                    <h4><b>Quyền lợi</b></h4>
-                    <p>- Mức lương: từ 8.000.000 - 15.000.000 triệu/tháng. (Chốt theo năng lực khi phỏng vấn)
-                      <br>- Thưởng tháng 13, thưởng hiệu quả công việc.
-                      <br>- Quyền lợi chung theo quy định của công ty.
-                    </p>
-                  </div>
-                  <div class="col-md-4">
-                    <h4><b>Địa điểm</b></h4>
-                    <p>Thị trấn Lạc Dương, TP. Đà Lạt, Lâm Đồng</p>
-                    <h4><b>Thời gian làm việc</b></h4>
-                    <p>Thứ 2 - Thứ 6 (từ 08:00 đến 17:00)</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="card">
-            <div class="card-header"
-              id="headingThree">
-              <div class="row justify-content-between">
-                <div class="col-md-8">
-                  <h3>Nhân Viên Kinh Doanh Giải Pháp Nông Nghiệp IoT</h3>
-                </div>
-                <div class="col-md-2">
-                  <button class="btn btn-primary collapsed"
-                    data-toggle="collapse"
-                    data-target="#collapseThree"
-                    aria-expanded="false"
-                    aria-controls="collapseThree">Tìm hiểu thêm</button>
-                </div>
-              </div>
-            </div>
-            <div id="collapseThree"
-              class="collapse"
-              aria-labelledby="headingThree"
-              data-parent="#accordion">
-              <div class="card-body">
-                <div class="row">
-                  <div class="col-md-8">
-                    <h4><b>Mô tả công việc</b></h4>
-                    <p>- Tìm kiếm, mở rộng mối quan hệ với khách hàng có nhu cầu về giải pháp nông nghiệp, thủy hải sản
-                      <br>- Giao dịch, đàm phán, ký kết các hợp đồng bán hàng.
-                      <br>- Giới thiệu các sản phẩm của công ty cho khách hàng. Lắng nghe, tiếp thu và tìm hướng giải
-                      quyết yêu cầu của khách hàng
-                      <br>- Tiếp thu, nâng cao kiến thức về sản phẩm và thị trường để tư vấn cho khách hàng.
-                      <br>- Giới thiệu và thuyết phục khách hàng sử dụng các thiết bị và giải pháp mới của công ty.
-                      <br>- Thực hiện, phối hợp triển khai, theo dõi hoạt động kinh doanh và đánh giá hiệu quả của từng
-                      hoạt động cụ thể.
-                      <br>- Phối hợp tốt với các phòng ban liên quan trong Công ty.
-                    </p>
-                    <h4><b>Yêu cầu ứng viên</b></h4>
-                    <p>- Ưu tiên ứng viên có 1 năm kinh nghiệm bán hàng trong lĩnh vực nhà kính và hệ thống tưới, phân
-                      bón, máy móc nông nghiệp, ... là 1 điểm cộng.
-                      <br>- Có khả năng sử dụng tiếng anh ở mức cơ bản
-                      <br>- Có kỹ năng đàm phán, thuyết trình, giao tiếp tốt
-                      <br>- Tự tin trong giao tiếp, có khả năng thuyết phục, ứng xử linh hoạt, ...
-                      <br>- Có đam mê với lĩnh vực kinh doanh, năng động, tiếp thu nhanh
-                      <br>- Thành thạo tin học văn phòng cơ bản như Word, Excel, PowerPoint, .
-                    </p>
-                    <h4><b>Quyền lợi</b></h4>
-                    <p>- Lương: Lương cứng 7.000.000 - 12.000.000 + hoa hồng (deal lương cứng theo kinh nghiệm làm việc)
-                      <br>- Thưởng hoa hồng cao/thưởng theo kết quả kinh doanh
-                      <br>- Được cung cấp các thiết bị làm việc
-                      <br>- Được đóng đầy đủ BHTN, BHXH, Teambuilding, các hoạt động giải trí hàng tuần của công ty
-                    </p>
-                  </div>
-                  <div class="col-md-4">
-                    <h4><b>Địa điểm</b></h4>
-                    <p>Thị trấn Lạc Dương, TP. Đà Lạt, Lâm Đồng</p>
-                    <p>Thủ Đức, TP Hồ Chí Minh</p>
-                    <h4><b>Thời gian làm việc</b></h4>
-                    <p>Thứ 2 - Thứ 6 (từ 08:00 đến 17:00)</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+    </section>
 
-        <!-- MODEL ỨNG TUYỂN -->
-        <div class="modal-ungtuyen">
-          <div class="d-grid col-2 mx-auto">
-            <button type="button"
-              class="btn btn-primary"
-              data-bs-toggle="modal"
-              data-bs-target="#ungtuyen">Ứng Tuyển</button>
+    <section class="block" id="apply" aria-labelledby="apply-h">
+      <div class="container block__grid">
+        <h2 id="apply-h" class="section-head">Gửi hồ sơ</h2>
+        <form class="form block__body" action="#" data-endpoint="" novalidate>
+          <div class="form__row">
+            <div class="field"><label for="name">Họ tên</label><input type="text" name="name" id="name" autocomplete="name" required></div>
+            <div class="field"><label for="phone">Số điện thoại</label><input type="tel" name="phone" id="phone" autocomplete="tel" required></div>
           </div>
-          <div class="modal fade"
-            id="ungtuyen"
-            tabindex="-1"
-            aria-labelledby="ungtuyenlabel"
-            aria-hidden="true">
-            <div class="modal-dialog modal-dialog-centered">
-              <div class="modal-content">
-                <div class="modal-header">
-                  <h3 class="modal-title"
-                    id="ungtuyenlabel">Ứng tuyển</h3>
-                  <button type="button"
-                    class="btn-close"
-                    data-bs-dismiss="modal"
-                    aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                  <div class="form">
-                    <div class="row">
-                      <label for="name"
-                        class="col-sm-3 col-form-label">Họ tên</label>
-                      <div class="col-sm-8">
-                        <input type="text"
-                          name="name"
-                          id="name"
-                          placeholder="Họ tên"
-                          class="inp">
-                      </div>
-                    </div>
-                    <div class="row">
-                      <label for="phone"
-                        class="col-sm-3 col-form-label">Số điện thoại</label>
-                      <div class="col-sm-8">
-                        <input type="tel"
-                          name="phone"
-                          id="phone"
-                          placeholder="Số điện thoại"
-                          class="inp">
-                      </div>
-                    </div>
-                    <div class="row">
-                      <label for="mail"
-                        class="col-sm-3 col-form-label">Email</label>
-                      <div class="col-sm-8">
-                        <input type="email"
-                          name="mail"
-                          id="mail"
-                          placeholder="Email"
-                          class="inp">
-                      </div>
-                    </div>
-                    <div class="row">
-                      <label for="congviec"
-                        class="col-sm-5 col-form-label">Chọn vị trí ứng tuyển</label>
-                      <div class="col-sm-6">
-                        <select id="congviec"
-                          class="inp">
-                          <option value="kysuctm">Kỹ Sư Chế Tạo Máy</option>
-                          <option value="kysunn">Kỹ Sư Nông Nghiệp</option>
-                          <option value="nvkd">Nhân Viên Kinh Doanh</option>
-                        </select>
-                      </div>
-                    </div>
-                    <label for="cv">Upload CV</label>
-                    <input type="file"
-                      id="cv"
-                      name="cv">
-                  </div>
-                  <div class="modal-footer">
-                    <button type="submit"
-                      class="btn btn-primary">Gửi</button>
-                  </div>
-                </div>
-              </div>
-            </div>
+          <div class="form__row">
+            <div class="field"><label for="mail">Email</label><input type="email" name="mail" id="mail" autocomplete="email" required></div>
+            <div class="field"><label for="congviec">Vị trí ứng tuyển</label>
+              <select id="congviec" name="position">
+                <option value="kysuctm">Kỹ sư chế tạo máy</option>
+                <option value="kysunn">Kỹ sư nông nghiệp</option>
+                <option value="nvkd">Nhân viên kinh doanh</option>
+              </select></div>
           </div>
-        </div>
-
+          <div class="field"><label for="intro">Giới thiệu ngắn</label><textarea id="intro" name="intro" rows="4"></textarea></div>
+          <div class="form__foot">
+            <button type="submit" class="btn btn--solid btn--lg">Gửi</button>
+            <p class="form__help" id="career-help" aria-live="polite"></p>
+          </div>
+          <p class="notice">Chưa có chức năng tải CV lên. Khi có máy chủ, hồ sơ sẽ gửi tới địa chỉ tuyển dụng của công ty.</p>
+        </form>
       </div>
-    </div>
-  </div>
+    </section>
+  </main>
 
-   <!-- FOOTER -->
-   <footer>
-    <div class="container-fluid bg-dark text-white py-4">
-      <div class="row">
-        <div class="col-md-4 align-content-center text-center">
-          <h5 class="text-warning"><img src="../logo.svg"
-              alt=""
-              class="me-1">TechFarm</h5>
-          <p class="fw-semibold text-warning text-uppercase">Giải pháp nông nghiệp hiện đại</p>
-        </div>
-
-        <div class="col-md-4 text-md-start align-content-center">
-          <p><i class="bi bi-geo-alt"></i> <span class="fw-bold">Địa chỉ:</span> Đường Hàn Thuyên, khu phố 6, Thủ Đức,
-            Hồ Chí Minh </p>
-          <p><i class="bi bi-telephone"></i><span class="fw-bold"> SĐT:</span> 0888450986</p>
-          <p><i class="bi bi-envelope"></i> <span class="fw-bold">Email:</span> 22521157@gm.uit.edu.vn </p>
-        </div>
-
-        <div class="col-md-2 mt-2">
-          <h5 class="text-warning text-uppercase">Liên kết</h5>
-          <ul class="list-unstyled">
-            <li>
-              <a href="../Landing/landing.html"
-                class="text-decoration-none text-white">Trang chủ</a>
-            </li>
-            <li>
-              <a href="../AboutUs/aboutus.html"
-                class="text-decoration-none text-white">Về chúng tôi</a>
-            </li>
-            <li>
-              <a href="../Product/product.html"
-                class="text-decoration-none text-white">Sản phẩm</a>
-            </li>
-            <li>
-              <a href="../Price/price.html"
-                class="text-decoration-none text-white">Giá</a>
-            </li>
-            <li>
-              <a href="../ContactUs/contactus.html"
-                class="text-decoration-none text-white ">Liên hệ</a>
-            </li>
-          </ul>
-        </div>
-
-        <div class="col-md-2">
-          <br>
-          <br>
-          <ul class="list-unstyled">
-            <li>
-              <a href="../News/news.html"
-                class="text-decoration-none text-white">Tin tức</a>
-            </li>
-            <li>
-              <a href="../Career/career.html"
-                class="text-decoration-none text-white">Việc làm</a>
-            </li>
-            <li>
-              <a href=""
-                class="text-decoration-none text-white">Điều khoản dịch vụ</a>
-            </li>
-            <li>
-              <a href=""
-                class="text-decoration-none text-white">Chính sách bảo mật</a>
-            </li>
-          </ul>
-        </div>
+  <!-- FOOTER -->
+  <footer class="foot">
+    <div class="container foot__grid">
+      <div class="foot__brand">
+        <a href="../Landing/landing.html" class="brand"><img src="../logo.svg" alt="" width="32" height="32"><span>TechFarm</span></a>
+        <p>Giải pháp nông nghiệp hiện đại</p>
       </div>
+
+      <address class="foot__contact">
+        <p><span>Địa chỉ</span>Chưa cập nhật</p>
+        <p><span>Điện thoại</span>Chưa cập nhật</p>
+        <p><span>Email</span><a href="mailto:lienhe@techfarm.example">lienhe@techfarm.example</a></p>
+      </address>
+
+      <nav class="foot__links" aria-label="Liên kết">
+        <h2>Liên kết</h2>
+        <ul>
+          <li><a href="../Landing/landing.html">Trang chủ</a></li>
+          <li><a href="../AboutUs/aboutus.html">Về chúng tôi</a></li>
+          <li><a href="../Product/product.html">Sản phẩm</a></li>
+          <li><a href="../Price/price.html">Giá</a></li>
+          <li><a href="../ContactUs/contactus.html">Liên hệ</a></li>
+        </ul>
+        <ul>
+          <li><a href="../News/news.html">Tin tức</a></li>
+          <li><a href="../Career/career.html">Việc làm</a></li>
+          <li><a href="">Điều khoản dịch vụ</a></li>
+          <li><a href="">Chính sách bảo mật</a></li>
+        </ul>
+      </nav>
+
+      <p class="foot__legal">Bản mẫu: giá, thông tin liên hệ và nội dung chỉ để minh họa.</p>
     </div>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-    crossorigin="anonymous"></script>
+  <script src="../site.js"></script>
 </body>
 
 </html>

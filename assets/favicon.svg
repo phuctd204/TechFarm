@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="TechFarm">
+  <rect width="48" height="48" rx="12" fill="#E5B05A"/>
+  <circle cx="24" cy="13" r="4" fill="#2A1A0F"/>
+  <path d="M8 24c6-4 26-4 32 0" fill="none" stroke="#2A1A0F" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M8 31c6-4 26-4 32 0" fill="none" stroke="#2A1A0F" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M8 38c6-4 26-4 32 0" fill="none" stroke="#2A1A0F" stroke-width="3.2" stroke-linecap="round"/>
+</svg>

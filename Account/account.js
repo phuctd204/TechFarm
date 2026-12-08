@@ -1,31 +1,37 @@
-import { user } from '../user.js';
-import { services } from '../services.js';
+import { currentUser, logout, deleteAccount } from "../auth.js";
+import { services } from "../services.js";
 
-$(document).ready(function () {
-    $('#userName').text(user.name);
-    $('#userEmail').text(user.email);
-    $('#userPassword').text(user.password);
+const me = currentUser();
+const view = document.getElementById("account-view");
+const guest = document.getElementById("account-guest");
 
-    const servicesList = $('#servicesList');
-    servicesList.empty();
-    user.services.forEach(serviceName => {
-        const service = services.find(s => s.name === serviceName);
-        if (service) {
-            servicesList.append(`<li class="list-group-item">${service.name} - ${service.time}</li>`);
-        }
-    });
+if (!me) {
+	guest.hidden = false;
+} else {
+	view.hidden = false;
+	document.getElementById("userName").textContent = me.name;
+	document.getElementById("userEmail").textContent = me.email;
 
-    $('#changePasswordBtn').click(function () {
-        alert('Chức năng sẽ sớm được cập nhật.');
-    });
+	const list = document.getElementById("servicesList");
+	const owned = (me.services || []).map((n) => services.find((s) => s.name === n)).filter(Boolean);
+	owned.forEach((s) => {
+		const li = document.createElement("li");
+		const strong = document.createElement("strong");
+		strong.textContent = s.name;
+		const span = document.createElement("span");
+		span.textContent = "Thời hạn: " + s.time;
+		li.append(strong, span);
+		list.append(li);
+	});
+	document.getElementById("servicesEmpty").hidden = owned.length > 0;
 
-    $('#logoutBtn').click(function () {
-        localStorage.removeItem('user');
-        localStorage.removeItem('avatar');
-        window.location.href = '../Login/login.html';
-    });
-
-    $('#deleteAccountBtn').click(function () {
-        alert('Chức năng sẽ sớm được cập nhật.');
-    });
-});
+	document.getElementById("logoutBtn").addEventListener("click", () => {
+		logout();
+		window.location.href = "../Login/login.html";
+	});
+	document.getElementById("deleteAccountBtn").addEventListener("click", () => {
+		if (!window.confirm("Xóa tài khoản này khỏi trình duyệt? Thao tác không hoàn tác được.")) return;
+		deleteAccount();
+		window.location.href = "../Landing/landing.html";
+	});
+}

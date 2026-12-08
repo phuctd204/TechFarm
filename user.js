@@ -1,8 +1,7 @@
-
+// Tài khoản mẫu để thử đăng nhập. Chỉ là dữ liệu demo, không phải người dùng thật.
 export const user = {
-    name: "Trần Dương Tấn Phước",
-    email: "22521157@gm.uit.edu.vn",
+    name: "Người dùng mẫu",
+    email: "demo@techfarm.example",
     password: "123456",
-    services: ["IoT Monitoring", "AI Analytics", "Smart Irrigation"]
+    services: ["TraceGREEN"]
 };
-

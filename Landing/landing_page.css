@@ -73,7 +73,7 @@
 .partners { padding-block: var(--section-gap-s); background: var(--color-light); color: var(--color-light-ink); }
 .partners .section-head { margin-bottom: var(--space-xl); }
 .partners__slots { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--gap-columns); margin: 0; padding: 0; list-style: none; }
-.partners__slots li { display: grid; justify-items: center; gap: var(--space-sm); padding-block: var(--space-xl); border: 1.5px dashed var(--color-light-muted); border-radius: var(--radius-card); color: var(--color-light-muted); font-weight: 600; }
+.partners__slots li { display: grid; justify-items: center; gap: var(--space-sm); padding: var(--space-xl) var(--space-md); border: 1.5px dashed var(--color-light-muted); border-radius: var(--radius-card); color: var(--color-light-muted); font-weight: 600; }
 .partners__note { margin-top: var(--space-lg); font-size: var(--text-sm); color: var(--color-light-muted); }
 @media (max-width: 60rem) { .partners__slots { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 40rem) { .partners__slots { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

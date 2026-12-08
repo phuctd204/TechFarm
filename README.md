@@ -57,7 +57,8 @@ Kiểm tra bằng `sloplint` của Hallmark: không còn lỗi nặng trên cả
 .
 ├── Landing/ Product/ Price/ Purchase/ Register/ Login/ Account/
 ├── News/ Career/ AboutUs/ ContactUs/ Legal/   # mỗi trang một thư mục: HTML, CSS, JS (nếu có); Legal: bảo mật, điều khoản, bảo hành
-├── assets/photos/    # ảnh Wikimedia có giấy phép mở, dạng WebP (ghi nguồn ở chân trang)
+├── assets/photos/    # ảnh Wikimedia có giấy phép mở, WebP (bản 1920px và 800px; ghi nguồn ở chân trang)
+├── assets/fonts/     # Be Vietnam Pro tự lưu (woff2: latin, vietnamese), không gọi Google Fonts
 ├── assets/           # favicon, logo-mark, og.jpg (ảnh chia sẻ), ảnh đại diện mặc định
 ├── tokens.css  base.css  site.css  site.js
 ├── auth.js           # đăng ký, đăng nhập, phiên (localStorage)

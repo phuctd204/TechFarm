@@ -65,7 +65,7 @@
       b.style.setProperty('--m', ((m - 8) / 72).toFixed(2));
       b.classList.toggle('is-dry', dry);
       b.setAttribute('aria-pressed', String(i === selected));
-      b.setAttribute('aria-label', 'Thửa ' + names[i] + ', độ ẩm ' + m + '%' + (dry ? ', cần tưới' : ''));
+      b.setAttribute('aria-label', 'Thửa ' + names[i] + ' ' + m + '%, độ ẩm đất' + (dry ? ', cần tưới' : ''));
       b.querySelector('.plot__val').textContent = m + '%';
       b.querySelector('.plot__flag').textContent = dry ? 'Cần tưới' : '';
     });

@@ -19,9 +19,13 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="preload" href="../assets/fonts/bevietnampro-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/bevietnampro-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/photos/paddy-laos-800.webp" as="image" fetchpriority="high" media="(max-width: 800px)">
+  <link rel="preload" href="../assets/photos/paddy-laos.webp" as="image" fetchpriority="high" media="(min-width: 801px)">
+  <link rel="stylesheet" href="../tokens.css">
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="../assets/fonts/fonts.css">
   <link rel="stylesheet" href="../site.css">
   <link rel="stylesheet" href="./style_aboutus.css">
 </head>
@@ -86,7 +90,7 @@
       </div>
     </section>
 
-    <figure class="band"><img src="../assets/photos/crop-strips.webp" width="1920" height="1440" loading="lazy" alt="Nhìn từ trên cao: những dải cây trồng xanh chạy dài tới chân trời"></figure>
+    <figure class="band"><img src="../assets/photos/crop-strips.webp" srcset="../assets/photos/crop-strips-800.webp 800w, ../assets/photos/crop-strips.webp 1920w" sizes="100vw" width="1920" height="1440" loading="lazy" alt="Nhìn từ trên cao: những dải cây trồng xanh chạy dài tới chân trời"></figure>
 
     <section class="block" aria-labelledby="what-h">
       <div class="container block__grid">

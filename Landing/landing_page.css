@@ -1,6 +1,7 @@
 /* Hallmark · shape: Mùa vụ, a photographed field then three layers, a cost tool and a partner form · genre: modern-minimal · theme: custom · redesign: full · job: buy · idea: "TechFarm reads the field like soil under a lamp: brand earth brown ground, ripe-rice gold for every decision the farmer can make." · vibe: "warm soil, ripe gold, plain facts"
  * paper: oklch(21% 0.03 55) · accent: oklch(79% 0.125 75) · display: Be Vietnam Pro · body: Be Vietnam Pro · hero: the real photograph edge to edge under a left-weighted soil wash, headline and two actions on it · nav: wordmark left, links centred, auth right, collapses to a Menu button · footer: wordmark and tagline, contact, two link columns · imagery: the user's own photographs and product shots from Product/ · signature: a cost tool that totals the real price list
  * axes: dark/geometric-sans/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · waive 39b · plot tiles are 177px squares, the field map itself, each a whole-plot touch target · a 44 to 52px button would shrink twelve plots to chips and lose the map */
 /* Hallmark · pre-emit critique: P3 H4 E3 S4 R4 V4 · weakest: E, the hero has no motion on purpose; stillness reads as calm on a field photograph */
 
 /* ---------- shared pieces ---------- */
@@ -106,4 +107,49 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .js .layer { opacity: 1; transform: none; }
+}
+
+/* ---------- field console (sample data) ---------- */
+.stage { padding-block: var(--section-gap-s); }
+.stage__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--space-xl) var(--gap-columns); align-items: start; }
+.stage__intro { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--space-md) var(--gap-columns); align-items: end; }
+.stage__intro .section-head { grid-column: 1 / span 7; max-width: 18ch; }
+.stage__intro p { grid-column: 9 / span 4; color: var(--color-ink-2); }
+.console { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: var(--space-xl); padding: var(--space-lg); background: var(--color-paper-2); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); }
+.console__map { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-sm); }
+.plot { display: grid; align-content: space-between; aspect-ratio: 1; padding: var(--space-md); border: 1.5px solid var(--color-rule); border-radius: var(--radius-card); background: color-mix(in oklch, var(--color-water) calc(var(--m, .5) * 100%), var(--color-dry)); color: var(--color-ink); text-align: left; cursor: pointer; transition: transform var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out); }
+.plot:hover { transform: translateY(-2px); border-color: var(--color-ink); }
+.plot:active { transform: translateY(0); }
+.plot[aria-pressed="true"] { outline: 3px solid var(--color-ink); outline-offset: 2px; }
+.plot.is-dry { border: 2px dashed var(--color-ink); }
+.plot__name { font-size: var(--text-sm); font-weight: 600; }
+.plot__val { font-family: var(--font-display); font-size: var(--text-2xl); font-weight: 800; line-height: 1; letter-spacing: var(--tracking-display); }
+.plot__flag { min-height: 1lh; font-size: var(--text-xs); font-weight: 600; }
+.console__side { display: grid; gap: var(--space-lg); align-content: start; }
+.console__ctl { display: grid; gap: var(--space-xs); }
+.console__ctl label { font-weight: 600; }
+.console__ctl input[type="range"] { width: 100%; accent-color: var(--color-accent); min-height: 32px; cursor: pointer; }
+.console__detail { padding-block: var(--space-md); border-block: var(--rule-hair) solid var(--color-rule); display: grid; gap: var(--space-2xs); }
+.console__name { color: var(--color-muted); font-size: var(--text-sm); }
+.console__big { font-family: var(--font-display); font-size: var(--text-display-s); font-weight: 800; line-height: 1; letter-spacing: var(--tracking-display); }
+.console__advice { color: var(--color-ink-2); min-height: 2lh; }
+.console__legend { display: grid; grid-template-columns: auto 1fr auto; gap: var(--space-sm); align-items: center; font-size: var(--text-sm); color: var(--color-muted); }
+.console__legend i { height: 10px; border-radius: var(--radius-pill); background: linear-gradient(90deg, var(--color-dry), var(--color-water)); }
+.console__note { font-size: var(--text-sm); color: var(--color-muted); }
+.console .btn { justify-self: start; }
+
+/* ---------- from sensor to decision ---------- */
+.flow { padding-block: var(--section-gap); }
+.flow .section-head { margin-bottom: var(--space-3xl); }
+
+@media (max-width: 60rem) {
+  .stage__intro .section-head, .stage__intro p { grid-column: 1 / -1; }
+  .console { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 40rem) {
+  .console { padding: var(--space-sm); }
+  .console__map { gap: var(--space-xs); }
+  .plot { padding: var(--space-xs); }
+  .plot__val { font-size: var(--text-md); }
+  .plot__flag { display: none; }
 }

@@ -42,6 +42,8 @@ TechFarm giới thiệu và bán ba dịch vụ phần mềm (TraceGREEN, iOT-GR
 
 Thiết kế dựng bằng skill [Hallmark](https://github.com/nutlope/hallmark) theo hướng riêng cho TechFarm: nền nâu đất, vàng lúa chín làm điểm nhấn (màu lấy từ logo), font Be Vietnam Pro (hỗ trợ đầy đủ tiếng Việt).
 
+Nhịp trang xen kẽ ba nền: nâu đất (mặc định), kem sáng (`.is-light`) và vàng lúa (`.is-gold`). Landing có "bảng điều khiển ruộng" tương tác (bấm thửa để xem độ ẩm, tưới thử), công cụ ước tính chi phí; các trang trong có banner ảnh và icon SVG cho từng thiết bị/dịch vụ.
+
 - [tokens.css](tokens.css): màu, font, cỡ chữ, khoảng cách. Mọi trang chỉ dùng biến, không ghi màu trực tiếp.
 - [base.css](base.css): reset và quy tắc nền (focus, giảm chuyển động, không tràn ngang).
 - [site.css](site.css) và [site.js](site.js): thanh điều hướng, nút, form, chân trang, menu người dùng; dùng chung mọi trang.

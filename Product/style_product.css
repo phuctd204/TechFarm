@@ -18,3 +18,5 @@
   .band { aspect-ratio: 16 / 9; }
 }
 @media (max-width: 40rem) { .row { grid-template-columns: minmax(0, 1fr); } .row .link { grid-column: 1; grid-row: auto; } }
+.row h3 { display: flex; align-items: center; gap: var(--space-sm); }
+.row h3 .ico { flex: none; }

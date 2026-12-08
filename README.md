@@ -36,7 +36,7 @@ TechFarm giới thiệu và bán ba dịch vụ phần mềm (TraceGREEN, iOT-GR
 | [Đăng ký](Register/register.html), [Đăng nhập](Login/login.html), [Tài khoản](Account/account.html) | Đăng ký, đăng nhập, xem dịch vụ, đăng xuất, xóa tài khoản (chạy trên trình duyệt, mật khẩu được băm SHA-256 kèm muối) |
 | [Tin tức](News/news.html), [Việc làm](Career/career.html), [Về chúng tôi](AboutUs/aboutus.html), [Liên hệ](ContactUs/contactus.html) | Bài viết kiến thức, vị trí mẫu, giới thiệu, form liên hệ |
 
-**Tài khoản thử:** `demo@techfarm.example` / `123456`, hoặc tự đăng ký.
+**Dùng thử:** đăng ký một tài khoản ngay trên trình duyệt (dữ liệu chỉ nằm trong máy bạn), rồi đăng nhập.
 
 ## Thiết kế
 
@@ -56,15 +56,16 @@ Kiểm tra bằng `sloplint` của Hallmark: không còn lỗi nặng trên cả
 ```
 .
 ├── Landing/ Product/ Price/ Purchase/ Register/ Login/ Account/
-├── News/ Career/ AboutUs/ ContactUs/     # mỗi trang một thư mục: HTML, CSS, JS (nếu có)
-├── assets/photos/    # ảnh Wikimedia có giấy phép mở (ghi nguồn ở chân trang)
-├── assets/           # favicon, logo-mark
+├── News/ Career/ AboutUs/ ContactUs/ Legal/   # mỗi trang một thư mục: HTML, CSS, JS (nếu có); Legal: bảo mật, điều khoản, bảo hành
+├── assets/photos/    # ảnh Wikimedia có giấy phép mở, dạng WebP (ghi nguồn ở chân trang)
+├── assets/           # favicon, logo-mark, og.jpg (ảnh chia sẻ), ảnh đại diện mặc định
 ├── tokens.css  base.css  site.css  site.js
 ├── auth.js           # đăng ký, đăng nhập, phiên (localStorage)
 ├── services.js       # bảng giá mẫu dùng cho Tài khoản và Đặt hàng
-├── user.js           # tài khoản demo
+├── 404.html  robots.txt  sitemap.xml
+├── tests/  playwright.config.js  .github/workflows/test.yml   # kiểm thử tự động
 ├── logo.svg
-└── vercel.json       # "/" chuyển tới trang Landing
+└── vercel.json       # "/" chuyển tới Landing; header bảo mật (CSP...), cache ảnh
 ```
 
 ## Chạy trên máy
@@ -101,3 +102,17 @@ Khoa Khoa học và Kỹ thuật Thông tin, ngành CNTT Việt-Nhật.
 | 22521157 | Trần Dương Tấn Phước |
 | 22520955 | Nguyễn Anh Hải Ngọc |
 | 22521140 | Tạ Duy Phúc |
+
+## Kiểm thử
+
+```bash
+npm install
+npx playwright install chromium
+npm test
+```
+
+Bộ kiểm thử Playwright (desktop và mobile) kiểm tra: mọi trang tải được, đúng một `h1`, không lỗi console, có canonical và thẻ chia sẻ; liên kết nội bộ không gãy; luồng đăng ký, đăng nhập; đặt hàng và bảng tính chi phí; form liên hệ. GitHub Actions chạy bộ này mỗi lần push.
+
+## Giá và pháp lý
+
+Giá hiển thị bằng VNĐ, quy đổi từ giá mẫu USD theo 1 USD = 25.000đ; sửa tại `services.js` và các trang Giá, Landing. Ba trang trong `Legal/` là văn bản mẫu, cần luật sư rà soát trước khi vận hành thật.

@@ -137,8 +137,15 @@
 @media (max-width: 60rem) { .steps { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); } }
 @media (max-width: 40rem) { .page-hero--photo { padding-block: var(--space-3xl) var(--space-2xl); } }
 
-.hero-delta { background-image: url("./assets/photos/delta.jpg"); }
-.hero-crop { background-image: url("./assets/photos/crop-strips.jpg"); background-position: center 40%; }
-.hero-floating { background-image: url("./assets/photos/floating-beds.jpg"); background-position: center 60%; }
-.hero-paddy { background-image: url("./assets/photos/paddy-laos.jpg"); background-position: center 55%; }
-.hero-hills { background-image: url("./assets/photos/hero-hills.jpg"); background-position: center 70%; }
+.hero-delta { background-image: url("./assets/photos/delta.webp"); }
+.hero-crop { background-image: url("./assets/photos/crop-strips.webp"); background-position: center 40%; }
+.hero-floating { background-image: url("./assets/photos/floating-beds.webp"); background-position: center 60%; }
+.hero-paddy { background-image: url("./assets/photos/paddy-laos.webp"); background-position: center 55%; }
+.hero-hills { background-image: url("./assets/photos/hero-hills.webp"); background-position: center 70%; }
+
+/* Văn bản dài (trang chính sách) */
+.prose { max-width: 68ch; }
+.prose h2 { margin-top: var(--space-xl); font-size: var(--text-xl); font-weight: 800; letter-spacing: var(--tracking-display); }
+.prose p { margin-top: var(--space-sm); color: var(--color-ink-2); }
+.prose .notice { margin-top: 0; }
+.prose__date { margin-top: var(--space-xl); font-size: var(--text-sm); color: var(--color-muted); }

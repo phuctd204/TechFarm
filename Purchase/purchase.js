@@ -7,7 +7,7 @@ const lines = ids.map((id) => services.find((s) => s.id === id)).filter(Boolean)
 	.filter((s, i, a) => a.indexOf(s) === i)
 	.map((s) => ({ ...s, qty: 1 }));
 
-const fmt = (n) => n.toLocaleString("vi-VN") + "$";
+const fmt = (n) => n.toLocaleString("vi-VN") + "đ";
 const list = document.getElementById("order-lines");
 const empty = document.getElementById("order-empty");
 const total = document.getElementById("order-total");

@@ -4,7 +4,7 @@
   if (!form) return;
   const year = document.getElementById('sum-year');
   const once = document.getElementById('sum-once');
-  const fmt = (n) => n.toLocaleString('vi-VN') + '$';
+  const fmt = (n) => n.toLocaleString('vi-VN') + 'đ';
   const update = () => {
     let y = 0, o = 0;
     form.querySelectorAll('input[type="checkbox"]:checked').forEach((c) => { y += Number(c.dataset.price); });

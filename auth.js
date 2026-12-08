@@ -1,9 +1,7 @@
 // Xác thực chạy hoàn toàn trên trình duyệt (bản mẫu, chưa có máy chủ).
 // Mật khẩu của tài khoản đăng ký được băm SHA-256 kèm muối trước khi lưu.
-import { user as demoUser } from "./user.js";
-
 const USERS_KEY = "techfarmUsers";
-const AVATAR = "../user-avatar.png";
+const AVATAR = "../assets/user-avatar.png";
 
 const toHex = (buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
 export async function hash(password, salt) {
@@ -27,7 +25,7 @@ export function logout() {
 
 export async function register({ name, email, password }) {
     const key = email.trim().toLowerCase();
-    if (key === demoUser.email || readUsers().some((u) => u.email === key)) return { ok: false, error: "Email này đã có tài khoản." };
+    if (readUsers().some((u) => u.email === key)) return { ok: false, error: "Email này đã có tài khoản." };
     const salt = crypto.randomUUID();
     const rec = { name: name.trim(), email: key, salt, hash: await hash(password, salt), services: [] };
     writeUsers([...readUsers(), rec]);
@@ -37,7 +35,6 @@ export async function register({ name, email, password }) {
 
 export async function login(email, password) {
     const key = email.trim().toLowerCase();
-    if (key === demoUser.email && password === demoUser.password) { startSession(demoUser); return { ok: true }; }
     const rec = readUsers().find((u) => u.email === key);
     if (rec && (await hash(password, rec.salt)) === rec.hash) { startSession(rec); return { ok: true }; }
     return { ok: false, error: "Email hoặc mật khẩu chưa đúng." };

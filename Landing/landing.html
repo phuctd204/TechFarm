@@ -6,11 +6,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>TechFarm | Nông nghiệp thông minh bằng IoT và AI</title>
   <meta name="description" content="TechFarm cung cấp thiết bị IoT, phần mềm truy vết nguồn gốc và AI dự báo năng suất cho nông dân và hợp tác xã Việt Nam.">
+  <meta name="theme-color" content="#2b1d12">
+  <link rel="canonical" href="https://techfarm.vercel.app/Landing/landing.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:site_name" content="TechFarm">
+  <meta property="og:title" content="TechFarm | Nông nghiệp thông minh bằng IoT và AI">
+  <meta property="og:description" content="TechFarm cung cấp thiết bị IoT, phần mềm truy vết nguồn gốc và AI dự báo năng suất cho nông dân và hợp tác xã Việt Nam.">
+  <meta property="og:url" content="https://techfarm.vercel.app/Landing/landing.html">
+  <meta property="og:image" content="https://techfarm.vercel.app/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <script>document.documentElement.classList.add('js');</script>
+  <script src="../js-flag.js"></script>
   <link rel="stylesheet" href="../site.css">
   <link rel="stylesheet" href="./landing_page.css">
 </head>
@@ -62,7 +74,7 @@
 
     <!-- HERO -->
     <section class="hero">
-      <img class="hero__img" src="../assets/photos/hero-hills.jpg" width="1920" height="1280"
+      <img class="hero__img" src="../assets/photos/hero-hills.webp" width="1920" height="1280"
         alt="Đồi canh tác nhấp nhô trong ánh sáng vàng lúc bình minh" fetchpriority="high">
       <div class="container hero__body">
         <h1>Mùa vụ chắc tay nhờ dữ liệu.</h1>
@@ -121,7 +133,7 @@
 
         <article class="layer">
           <div class="layer__media">
-            <img src="../assets/photos/floating-beds.jpg" width="1920" height="1279" loading="lazy"
+            <img src="../assets/photos/floating-beds.webp" width="1920" height="1279" loading="lazy"
               alt="Nhìn từ trên cao: những luống rau nổi trên mặt nước và một người làm vườn trên xuồng">
           </div>
           <div class="layer__text">
@@ -134,7 +146,7 @@
 
         <article class="layer layer--flip">
           <div class="layer__media">
-            <img src="../assets/photos/paddy-laos.jpg" width="1920" height="1280" loading="lazy"
+            <img src="../assets/photos/paddy-laos.webp" width="1920" height="1280" loading="lazy"
               alt="Cậu bé cho bò ăn rơm giữa ruộng lúa ngập nước, mặt nước phản chiếu ánh hoàng hôn">
           </div>
           <div class="layer__text">
@@ -147,7 +159,7 @@
 
         <article class="layer">
           <div class="layer__media">
-            <img src="../assets/photos/crop-strips.jpg" width="1920" height="1440" loading="lazy"
+            <img src="../assets/photos/crop-strips.webp" width="1920" height="1440" loading="lazy"
               alt="Nhìn từ trên cao: những dải cây trồng xanh chạy dài tới chân trời">
           </div>
           <div class="layer__text">
@@ -172,19 +184,19 @@
           <fieldset>
             <legend>Dịch vụ theo năm (giá mẫu)</legend>
             <label class="opt">
-              <input type="checkbox" name="svc" value="3800" data-price="3800">
+              <input type="checkbox" name="svc" value="3800" data-price="95000000">
               <span class="opt__name">TraceGREEN</span>
-              <span class="opt__price num">3.800$/năm</span>
+              <span class="opt__price num">95.000.000đ/năm</span>
             </label>
             <label class="opt">
-              <input type="checkbox" name="svc" value="5000" data-price="5000">
+              <input type="checkbox" name="svc" value="5000" data-price="125000000">
               <span class="opt__name">iOT-GREEN</span>
-              <span class="opt__price num">5.000$/năm</span>
+              <span class="opt__price num">125.000.000đ/năm</span>
             </label>
             <label class="opt">
-              <input type="checkbox" name="svc" value="1000" data-price="1000">
+              <input type="checkbox" name="svc" value="1000" data-price="25000000">
               <span class="opt__name">BrainGREEN</span>
-              <span class="opt__price num">1.000$/năm</span>
+              <span class="opt__price num">25.000.000đ/năm</span>
             </label>
           </fieldset>
 
@@ -192,18 +204,18 @@
             <legend>Thiết bị, mua một lần (giá mẫu)</legend>
             <label class="opt opt--qty">
               <span class="opt__name">Robot nông nghiệp</span>
-              <span class="opt__price num">450$/con</span>
-              <input type="number" min="0" max="99" value="0" inputmode="numeric" name="robot" data-price="450" aria-label="Số lượng robot nông nghiệp">
+              <span class="opt__price num">11.250.000đ/con</span>
+              <input type="number" min="0" max="99" value="0" inputmode="numeric" name="robot" data-price="11250000" aria-label="Số lượng robot nông nghiệp">
             </label>
             <label class="opt opt--qty">
               <span class="opt__name">Drone-GREEN</span>
-              <span class="opt__price num">200$/con</span>
-              <input type="number" min="0" max="99" value="0" inputmode="numeric" name="drone" data-price="200" aria-label="Số lượng Drone-GREEN">
+              <span class="opt__price num">5.000.000đ/con</span>
+              <input type="number" min="0" max="99" value="0" inputmode="numeric" name="drone" data-price="5000000" aria-label="Số lượng Drone-GREEN">
             </label>
             <label class="opt opt--qty">
               <span class="opt__name">Hệ thống tưới tiêu</span>
-              <span class="opt__price num">100$/hệ thống</span>
-              <input type="number" min="0" max="99" value="0" inputmode="numeric" name="tuoi" data-price="100" aria-label="Số lượng hệ thống tưới tiêu">
+              <span class="opt__price num">2.500.000đ/hệ thống</span>
+              <input type="number" min="0" max="99" value="0" inputmode="numeric" name="tuoi" data-price="2500000" aria-label="Số lượng hệ thống tưới tiêu">
             </label>
           </fieldset>
         </form>
@@ -211,11 +223,11 @@
         <div class="calc__total" aria-live="polite">
           <div>
             <p class="calc__label">Dịch vụ mỗi năm</p>
-            <p class="calc__sum num" id="sum-year">0$</p>
+            <p class="calc__sum num" id="sum-year">0đ</p>
           </div>
           <div>
             <p class="calc__label">Thiết bị một lần</p>
-            <p class="calc__sum num" id="sum-once">0$</p>
+            <p class="calc__sum num" id="sum-once">0đ</p>
           </div>
           <a href="../Price/price.html" class="btn btn--solid btn--lg">Đăng ký dịch vụ</a>
           <p class="calc__note" id="calc-note">Giá mẫu, chưa gồm thuế.</p>
@@ -327,8 +339,9 @@
         <ul>
           <li><a href="../News/news.html">Tin tức</a></li>
           <li><a href="../Career/career.html">Việc làm</a></li>
-          <li><a href="">Điều khoản dịch vụ</a></li>
-          <li><a href="">Chính sách bảo mật</a></li>
+          <li><a href="../Legal/terms.html">Điều khoản dịch vụ</a></li>
+          <li><a href="../Legal/privacy.html">Chính sách bảo mật</a></li>
+          <li><a href="../Legal/warranty.html">Bảo hành và đổi trả</a></li>
         </ul>
       </nav>
 

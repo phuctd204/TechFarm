@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /Account/
+Disallow: /Purchase/
+
+Sitemap: https://techfarm.vercel.app/sitemap.xml
